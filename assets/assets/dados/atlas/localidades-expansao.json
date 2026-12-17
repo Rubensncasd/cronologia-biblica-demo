@@ -1,0 +1,1421 @@
+[
+ {
+  "id": "gosen",
+  "nome": "Região de Gósen",
+  "aliases": [
+   "Gósen",
+   "Terra de Gósen",
+   "Goshen"
+  ],
+  "regiao": "Egito",
+  "testamento": "AT",
+  "tipo": "Região",
+  "latitude": 30.8,
+  "longitude": 31.8,
+  "precisao": "regional aproximada",
+  "descricao": "Região do delta oriental do Nilo onde os israelitas habitaram no Egito, segundo o relato bíblico.",
+  "referencias": [
+   "Gênesis 47:5-6",
+   "Êxodo 8:22"
+  ],
+  "nota": "Coordenada reutilizada do ponto da rota do Êxodo no legado (rotas.json). Região, não cidade: o ponto exato dentro do delta não é definido pelo texto.",
+  "nome_internacional": "Goshen region",
+  "nome_transliterado": "Goshen"
+ },
+ {
+  "id": "ramesses",
+  "nome": "Ramessés",
+  "aliases": [
+   "Ramessés",
+   "Rameses",
+   "Raamsés"
+  ],
+  "regiao": "Egito",
+  "testamento": "AT",
+  "tipo": "Cidade",
+  "latitude": 30.8,
+  "longitude": 31.9,
+  "precisao": "identificação geográfica discutida",
+  "descricao": "Ponto de partida da saída do Egito mencionado no relato bíblico.",
+  "referencias": [
+   "Êxodo 12:37"
+  ],
+  "nota": "Coordenada reutilizada do ponto da rota do Êxodo no legado (rotas.json). A identificação de Ramessés com um sítio específico é discutida.",
+  "nome_internacional": "Rameses",
+  "nome_transliterado": "Raamses"
+ },
+ {
+  "id": "sucote",
+  "nome": "Sucote",
+  "aliases": [
+   "Sucote",
+   "Succoth",
+   "Sucot"
+  ],
+  "regiao": "Egito",
+  "testamento": "AT",
+  "tipo": "Cidade",
+  "latitude": 30.6,
+  "longitude": 32.1,
+  "precisao": "aproximada",
+  "descricao": "Etapa inicial da saída do Egito, após Ramessés.",
+  "referencias": [
+   "Êxodo 12:37",
+   "Êxodo 13:20"
+  ],
+  "nota": "Coordenada reutilizada do ponto da rota do Êxodo no legado (rotas.json).",
+  "nome_internacional": "Succoth",
+  "nome_transliterado": "Sukkot"
+ },
+ {
+  "id": "deserto-de-sim",
+  "nome": "Deserto de Sim",
+  "aliases": [
+   "Deserto de Sim",
+   "Deserto de Sin",
+   "Wilderness of Sin"
+  ],
+  "regiao": "Deserto do Sinai",
+  "testamento": "AT",
+  "tipo": "Região",
+  "latitude": 28.8,
+  "longitude": 33.4,
+  "precisao": "regional aproximada",
+  "descricao": "Deserto da jornada de Israel, associado ao episódio do maná.",
+  "referencias": [
+   "Êxodo 16:1"
+  ],
+  "nota": "Coordenada reutilizada do ponto da rota do Êxodo no legado (rotas.json). Região, não cidade.",
+  "nome_internacional": "Wilderness of Sin",
+  "nome_transliterado": "Midbar Sin"
+ },
+ {
+  "id": "sinai",
+  "nome": "Região do Sinai",
+  "aliases": [
+   "Sinai",
+   "Monte Sinai",
+   "Horebe"
+  ],
+  "regiao": "Península do Sinai",
+  "testamento": "AT",
+  "tipo": "Monte",
+  "latitude": 28.5,
+  "longitude": 33.9,
+  "precisao": "região aproximada",
+  "descricao": "Região tradicionalmente associada à entrega da Lei. A localização exata do monte é debatida.",
+  "referencias": [
+   "Êxodo 19:1-2",
+   "Êxodo 20:1-17"
+  ],
+  "nota": "Coordenada reutilizada do ponto da rota do Êxodo no legado (rotas.json). A localização exata do monte Sinai é debatida entre estudiosos.",
+  "nome_internacional": "Sinai region",
+  "nome_transliterado": "Sinai"
+ },
+ {
+  "id": "cades-barneia",
+  "nome": "Cades-Barneia",
+  "aliases": [
+   "Cades-Barneia",
+   "Cades",
+   "Kadesh-barnea"
+  ],
+  "regiao": "Deserto do Neguebe",
+  "testamento": "AT",
+  "tipo": "Cidade",
+  "latitude": 30.6,
+  "longitude": 34.4,
+  "precisao": "identificação aproximada",
+  "descricao": "Local importante nos relatos da peregrinação e das decisões de Israel, de onde partiram os espias.",
+  "referencias": [
+   "Números 13:26",
+   "Números 20:1"
+  ],
+  "nota": "Coordenada reutilizada do ponto da rota do Êxodo no legado (rotas.json). Identificação aproximada.",
+  "nome_internacional": "Kadesh-barnea",
+  "nome_transliterado": "Kadesh-barnea"
+ },
+ {
+  "id": "planicies-de-moabe",
+  "nome": "Planícies de Moabe",
+  "aliases": [
+   "Planícies de Moabe",
+   "Arvot Moav",
+   "Campos de Moabe"
+  ],
+  "regiao": "Moabe",
+  "testamento": "AT",
+  "tipo": "Região",
+  "latitude": 31.8,
+  "longitude": 35.7,
+  "precisao": "regional aproximada",
+  "descricao": "Região onde Israel acampou antes da entrada em Canaã. Aqui termina a jornada de Moisés.",
+  "referencias": [
+   "Números 22:1",
+   "Deuteronômio 34:1-5"
+  ],
+  "nota": "Coordenada reutilizada do ponto da rota do Êxodo no legado (rotas.json). Região, não cidade.",
+  "nome_internacional": "Plains of Moab",
+  "nome_transliterado": "Arvot Moav"
+ },
+ {
+  "id": "rio-jordao",
+  "nome": "Rio Jordão — região de travessia",
+  "aliases": [
+   "Rio Jordão",
+   "Jordão",
+   "Jordan River"
+  ],
+  "regiao": "Vale do Jordão",
+  "testamento": "AT e NT",
+  "tipo": "Rio",
+  "latitude": 31.9,
+  "longitude": 35.55,
+  "precisao": "aproximada",
+  "descricao": "Região da travessia do Jordão na entrada em Canaã; o ponto exato representado é aproximado.",
+  "referencias": [
+   "Josué 3:1-17",
+   "Josué 4:1-24"
+  ],
+  "nota": "Coordenada reutilizada do ponto da rota de Josué no legado (rotas.json). O texto relata a travessia; o ponto exato é aproximado.",
+  "nome_internacional": "Jordan River crossing region",
+  "nome_transliterado": "Yarden"
+ },
+ {
+  "id": "siquem",
+  "nome": "Siquém",
+  "aliases": [
+   "Siquém",
+   "Shechem",
+   "Sichem"
+  ],
+  "regiao": "Samaria",
+  "testamento": "AT",
+  "tipo": "Cidade",
+  "latitude": 32.214,
+  "longitude": 35.282,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade cananeia e israelita entre os montes Gerizim e Ebal, onde Abraão construiu o primeiro altar na terra de Canaã e onde Josué renovou a aliança.",
+  "referencias": [
+   "Gênesis 12:6-7",
+   "Gênesis 33:18-20",
+   "Josué 24:1-25"
+  ],
+  "nota": "Identificada com Tell Balata, a leste de Nablus. Coordenada do sítio arqueológico (Wikipedia/OpenBible.info).",
+  "nome_internacional": "Shechem",
+  "nome_transliterado": "Shechem"
+ },
+ {
+  "id": "betel",
+  "nome": "Betel",
+  "aliases": [
+   "Betel",
+   "Bethel",
+   "Luz"
+  ],
+  "regiao": "Judá",
+  "testamento": "AT",
+  "tipo": "Cidade",
+  "latitude": 31.928,
+  "longitude": 35.24,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade da jornada dos patriarcas, onde Jacó sonhou com a escada e onde Abraão acampou entre Betel e Ai.",
+  "referencias": [
+   "Gênesis 12:8",
+   "Gênesis 28:10-22",
+   "Gênesis 35:1-7"
+  ],
+  "nota": "Identificada com Beitin, na Cisjordânia. Coordenada conferida por geocodificação.",
+  "nome_internacional": "Bethel",
+  "nome_transliterado": "Bethel"
+ },
+ {
+  "id": "ai",
+  "nome": "Ai",
+  "aliases": [
+   "Ai",
+   "Hai",
+   "Aia"
+  ],
+  "regiao": "Judá",
+  "testamento": "AT",
+  "tipo": "Cidade",
+  "latitude": 31.917,
+  "longitude": 35.261,
+  "precisao": "identificação geográfica discutida",
+  "descricao": "Cidade próxima a Betel, uma das primeiras conquistadas por Josué após Jericó.",
+  "referencias": [
+   "Gênesis 12:8",
+   "Josué 7:1-5",
+   "Josué 8:1-29"
+  ],
+  "nota": "Identificação tradicional com et-Tell, perto de Deir Dibwan. A identificação é discutida: uma minoria propõe Khirbet el-Maqatir. Coordenada do sítio et-Tell (Wikipedia/OpenBible.info).",
+  "nome_internacional": "Ai",
+  "nome_transliterado": "Ha-Ay"
+ },
+ {
+  "id": "gerar",
+  "nome": "Gerar",
+  "aliases": [
+   "Gerar",
+   "Tel Haror"
+  ],
+  "regiao": "Neguebe",
+  "testamento": "AT",
+  "tipo": "Cidade",
+  "latitude": 31.382,
+  "longitude": 34.607,
+  "precisao": "identificação geográfica discutida",
+  "descricao": "Cidade filisteia do Neguebe, onde Abraão e Isaque viveram junto a Abimeleque.",
+  "referencias": [
+   "Gênesis 20:1-2",
+   "Gênesis 26:1-6",
+   "2 Crônicas 14:13-14"
+  ],
+  "nota": "Identificada com Tel Haror, no Neguebe ocidental. A identificação é plausível, mas outros sítios foram propostos. Coordenada do sítio Tel Haror (Wikipedia/OpenBible.info).",
+  "nome_internacional": "Gerar",
+  "nome_transliterado": "Gerar"
+ },
+ {
+  "id": "moria",
+  "nome": "Moriá",
+  "aliases": [
+   "Moriá",
+   "Monte Moriá",
+   "Moriah"
+  ],
+  "regiao": "Judá",
+  "testamento": "AT",
+  "tipo": "Monte",
+  "latitude": 31.778,
+  "longitude": 35.236,
+  "precisao": "identificação tradicional",
+  "descricao": "Monte da prova de Abraão com Isaque; a tradição judaica o identifica com o Monte do Templo em Jerusalém.",
+  "referencias": [
+   "Gênesis 22:1-14",
+   "2 Crônicas 3:1"
+  ],
+  "nota": "Coordenada do Monte do Templo (Wikipedia). A identificação de Moriá (Gênesis 22) com o Monte do Templo (2 Crônicas 3:1) é tradicional; parte da erudição moderna trata os dois como distintos. A coordenada é a mesma de Jerusalém no legado — o lugar é o mesmo sítio, com outro nome e outro significado no estudo.",
+  "nome_internacional": "Moriah",
+  "nome_transliterado": "Moriah"
+ },
+ {
+  "id": "betania",
+  "nome": "Betânia",
+  "aliases": [
+   "Betânia",
+   "Bethany",
+   "al-Eizariya"
+  ],
+  "regiao": "Judá",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 31.771,
+  "longitude": 35.26,
+  "precisao": "localidade identificada",
+  "descricao": "Aldeia no monte das Oliveiras, lar de Lázaro, Marta e Maria; ali Jesus ressuscitou Lázaro e de ali subiu ao céu.",
+  "referencias": [
+   "João 11:1-44",
+   "Lucas 24:50-51",
+   "Mateus 21:17"
+  ],
+  "nota": "Identificada com al-Eizariya, a leste de Jerusalém. Coordenada conferida por geocodificação.",
+  "nome_internacional": "Bethany",
+  "nome_transliterado": "Bethany"
+ },
+ {
+  "id": "mar-da-galileia",
+  "nome": "Mar da Galileia",
+  "aliases": [
+   "Mar da Galileia",
+   "Lago de Genesaré",
+   "Lago de Tiberíades",
+   "Quinerete"
+  ],
+  "regiao": "Galileia",
+  "testamento": "NT",
+  "tipo": "Lago",
+  "latitude": 32.833,
+  "longitude": 35.583,
+  "precisao": "Aproximada",
+  "descricao": "Lago de água doce da Galileia, centro de grande parte do ministério de Jesus: o chamado dos discípulos, a tempestade acalmada e Jesus andando sobre as águas.",
+  "referencias": [
+   "Mateus 4:18-22",
+   "Marcos 4:35-41",
+   "João 6:1-21",
+   "Lucas 5:1-11"
+  ],
+  "nota": "Coordenada do centro do lago (Wikipedia). Lago, não cidade: o ponto marca a área, não um sítio.",
+  "nome_internacional": "Sea of Galilee",
+  "nome_transliterado": "Yam Kinneret"
+ },
+ {
+  "id": "cesareia-de-filipe",
+  "nome": "Cesareia de Filipe",
+  "aliases": [
+   "Cesareia de Filipe",
+   "Caesarea Philippi",
+   "Paneias",
+   "Banias"
+  ],
+  "regiao": "Golan",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 33.249,
+  "longitude": 35.694,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade junto às nascentes do Jordão, onde Pedro confessou que Jesus é o Cristo.",
+  "referencias": [
+   "Mateus 16:13-20",
+   "Marcos 8:27-30"
+  ],
+  "nota": "Identificada com Banias, no sopé do monte Hermom. Coordenada do sítio de Banias (Wikipedia).",
+  "nome_internacional": "Caesarea Philippi",
+  "nome_transliterado": "Caesarea Philippi"
+ },
+ {
+  "id": "tiro",
+  "nome": "Tiro",
+  "aliases": [
+   "Tiro",
+   "Tyre"
+  ],
+  "regiao": "Fenícia",
+  "testamento": "AT e NT",
+  "tipo": "Cidade",
+  "latitude": 33.271,
+  "longitude": 35.2,
+  "precisao": "Aproximada",
+  "descricao": "Cidade portuária fenícia, visitada por Jesus e por Paulo; alvo de profecia em Ezequiel.",
+  "referencias": [
+   "Mateus 15:21-28",
+   "Marcos 7:24-30",
+   "Atos 21:3-7"
+  ],
+  "nota": "Cidade moderna de Sur, no Líbano, sobre a antiga Tiro. Coordenada conferida por geocodificação.",
+  "nome_internacional": "Tyre",
+  "nome_transliterado": "Tyre"
+ },
+ {
+  "id": "sidom",
+  "nome": "Sidom",
+  "aliases": [
+   "Sidom",
+   "Sidon",
+   "Saida"
+  ],
+  "regiao": "Fenícia",
+  "testamento": "AT e NT",
+  "tipo": "Cidade",
+  "latitude": 33.563,
+  "longitude": 35.368,
+  "precisao": "Aproximada",
+  "descricao": "Cidade portuária fenícia ao norte de Tiro, na região visitada por Jesus; Paulo parou ali a caminho de Roma.",
+  "referencias": [
+   "Mateus 11:21-22",
+   "Marcos 7:24-31",
+   "Atos 27:3"
+  ],
+  "nota": "Cidade moderna de Saida, no Líbano. Coordenada conferida por geocodificação.",
+  "nome_internacional": "Sidon",
+  "nome_transliterado": "Sidon"
+ },
+ {
+  "id": "antioquia",
+  "nome": "Antioquia",
+  "aliases": [
+   "Antioquia",
+   "Antioquia da Síria",
+   "Antakya"
+  ],
+  "regiao": "Síria",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 36.202,
+  "longitude": 36.159,
+  "precisao": "Aproximada",
+  "descricao": "Antioquia da Síria, onde os discípulos foram chamados cristãos pela primeira vez e de onde partiram as viagens missionárias de Paulo.",
+  "referencias": [
+   "Atos 11:19-26",
+   "Atos 13:1-3",
+   "Atos 14:26-28",
+   "Atos 15:22-35"
+  ],
+  "nota": "Antioquia da Síria, hoje Antakya, na Turquia. Não confundir com Antioquia da Pisídia. Coordenada conferida por geocodificação.",
+  "nome_internacional": "Antioch",
+  "nome_transliterado": "Antioch"
+ },
+ {
+  "id": "tarso",
+  "nome": "Tarso",
+  "aliases": [
+   "Tarso",
+   "Tarsus"
+  ],
+  "regiao": "Cilícia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 36.915,
+  "longitude": 34.894,
+  "precisao": "Aproximada",
+  "descricao": "Cidade natal de Paulo, na Cilícia.",
+  "referencias": [
+   "Atos 9:11",
+   "Atos 9:30",
+   "Atos 11:25-26",
+   "Atos 21:39"
+  ],
+  "nota": "Cidade moderna de Tarsus, na Turquia. Coordenada conferida por geocodificação.",
+  "nome_internacional": "Tarsus",
+  "nome_transliterado": "Tarsus"
+ },
+ {
+  "id": "salamina",
+  "nome": "Salamina",
+  "aliases": [
+   "Salamina",
+   "Salamis",
+   "Constância"
+  ],
+  "regiao": "Chipre",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 35.18,
+  "longitude": 33.903,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade da costa leste de Chipre, onde Paulo e Barnabé pregaram nas sinagogas na primeira viagem missionária.",
+  "referencias": [
+   "Atos 13:5"
+  ],
+  "nota": "Sítio arqueológico a cerca de 6 km ao norte de Famagusta, Chipre. Coordenada de ToposText/Wikidata (35.179951, 33.903053), arredondada aqui para 35.18, 33.903.",
+  "nome_internacional": "Salamis",
+  "nome_transliterado": "Salamis"
+ },
+ {
+  "id": "pafos",
+  "nome": "Pafos",
+  "aliases": [
+   "Pafos",
+   "Paphos",
+   "Nea Paphos"
+  ],
+  "regiao": "Chipre",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 34.76,
+  "longitude": 32.407,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade da costa sudoeste de Chipre, onde Paulo pregou ao procônsul Sérgio Paulo e Elimas foi cegado.",
+  "referencias": [
+   "Atos 13:6-12"
+  ],
+  "nota": "Nea Paphos, a Pafos do tempo de Paulo (a antiga Pafos ficava em Kouklia, a cerca de 12 km). Coordenada do sítio de Nea Paphos (Wikipedia).",
+  "nome_internacional": "Paphos",
+  "nome_transliterado": "Paphos"
+ },
+ {
+  "id": "listra",
+  "nome": "Listra",
+  "aliases": [
+   "Listra",
+   "Lystra"
+  ],
+  "regiao": "Licaônia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 37.602,
+  "longitude": 32.338,
+  "precisao": "identificação geográfica discutida",
+  "descricao": "Cidade da Licaônia onde Paulo curou um coxo, foi apedrejado e onde Timóteo se juntou a ele.",
+  "referencias": [
+   "Atos 14:6-20",
+   "Atos 16:1-3",
+   "2 Timóteo 3:11"
+  ],
+  "nota": "Sítio perto de Hatunsaray, ao sul de Konya, Turquia. A identificação é a mais aceita, mas o ToposText marca a confiança como baixa. Coordenada da Wikipedia/ToposText (37.60194, 32.33833).",
+  "nome_internacional": "Lystra",
+  "nome_transliterado": "Lystra"
+ },
+ {
+  "id": "derbe",
+  "nome": "Derbe",
+  "aliases": [
+   "Derbe",
+   "Claudioderbe",
+   "Kerti Höyük"
+  ],
+  "regiao": "Licaônia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 37.349,
+  "longitude": 33.362,
+  "precisao": "identificação geográfica discutida",
+  "descricao": "Cidade da Licaônia, ponto mais oriental da primeira viagem missionária de Paulo.",
+  "referencias": [
+   "Atos 14:6",
+   "Atos 14:20-21",
+   "Atos 16:1"
+  ],
+  "nota": "Identificada com Kerti Höyük, perto de Ekinözü, província de Karaman, Turquia. A identificação é a mais aceita, mas não é certa; outros sítios foram propostos. Coordenada do monte Kerti Höyük (Mapcarta/OpenBible.info).",
+  "nome_internacional": "Derbe",
+  "nome_transliterado": "Derbe"
+ },
+ {
+  "id": "iconio",
+  "nome": "Icônio",
+  "aliases": [
+   "Icônio",
+   "Iconium",
+   "Konya"
+  ],
+  "regiao": "Licaônia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 37.871,
+  "longitude": 32.508,
+  "precisao": "Aproximada",
+  "descricao": "Cidade da Licaônia onde Paulo e Barnabé pregaram na sinagoga e de onde tiveram de fugir por perseguição.",
+  "referencias": [
+   "Atos 13:51",
+   "Atos 14:1-6",
+   "Atos 16:2"
+  ],
+  "nota": "Cidade moderna de Konya, na Turquia. Coordenada conferida por geocodificação.",
+  "nome_internacional": "Iconium",
+  "nome_transliterado": "Iconium"
+ },
+ {
+  "id": "efeso",
+  "nome": "Éfeso",
+  "aliases": [
+   "Éfeso",
+   "Ephesus",
+   "Selçuk"
+  ],
+  "regiao": "Ásia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 37.944,
+  "longitude": 27.341,
+  "precisao": "localidade identificada",
+  "descricao": "Grande cidade portuária da Ásia Menor, onde Paulo trabalhou por cerca de dois anos; destinatária da carta aos Efésios e da primeira mensagem às sete igrejas em Apocalipse.",
+  "referencias": [
+   "Atos 18:19-21",
+   "Atos 19:1-41",
+   "Efésios 1:1",
+   "Apocalipse 2:1-7"
+  ],
+  "nota": "Sítio arqueológico junto a Selçuk, Turquia. Coordenada conferida por geocodificação.",
+  "nome_internacional": "Ephesus",
+  "nome_transliterado": "Ephesus"
+ },
+ {
+  "id": "filipos",
+  "nome": "Filipos",
+  "aliases": [
+   "Filipos",
+   "Philippi",
+   "Filippoi"
+  ],
+  "regiao": "Macedônia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 41.013,
+  "longitude": 24.286,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade da Macedônia, primeira cidade da Europa onde Paulo pregou; ali Lídia se converteu e Paulo e Silas foram presos.",
+  "referencias": [
+   "Atos 16:11-40",
+   "Filipenses 1:1"
+  ],
+  "nota": "Sítio arqueológico de Filippoi, perto de Kavala, Grécia; Patrimônio Mundial da UNESCO. Coordenada da Wikipedia (41.01306, 24.28639).",
+  "nome_internacional": "Philippi",
+  "nome_transliterado": "Philippi"
+ },
+ {
+  "id": "tessalonica",
+  "nome": "Tessalônica",
+  "aliases": [
+   "Tessalônica",
+   "Thessalonica",
+   "Salônica"
+  ],
+  "regiao": "Macedônia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 40.64,
+  "longitude": 22.937,
+  "precisao": "Aproximada",
+  "descricao": "Cidade portuária da Macedônia onde Paulo pregou na sinagoga; destinatária das cartas aos Tessalonicenses.",
+  "referencias": [
+   "Atos 17:1-9",
+   "1 Tessalonicenses 1:1"
+  ],
+  "nota": "Cidade moderna de Tessalônica, Grécia. Coordenada conferida por geocodificação.",
+  "nome_internacional": "Thessalonica",
+  "nome_transliterado": "Thessalonica"
+ },
+ {
+  "id": "corinto",
+  "nome": "Corinto",
+  "aliases": [
+   "Corinto",
+   "Corinth",
+   "Corinto Antiga"
+  ],
+  "regiao": "Acaia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 37.906,
+  "longitude": 22.879,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade do istmo de Corinto, onde Paulo trabalhou por um ano e seis meses; destinatária das cartas aos Coríntios.",
+  "referencias": [
+   "Atos 18:1-18",
+   "1 Coríntios 1:2",
+   "2 Coríntios 1:1"
+  ],
+  "nota": "Coordenada da Corinto antiga (Archaia Korinthos), não da cidade moderna, que fica cerca de 5 km a nordeste. Fonte: Archaeomap/Wikipedia (37.9059, 22.8789).",
+  "nome_internacional": "Corinth",
+  "nome_transliterado": "Corinth"
+ },
+ {
+  "id": "atenas",
+  "nome": "Atenas",
+  "aliases": [
+   "Atenas",
+   "Athens"
+  ],
+  "regiao": "Ática",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 37.976,
+  "longitude": 23.736,
+  "precisao": "Aproximada",
+  "descricao": "Capital da Grécia antiga, onde Paulo pregou no Areópago.",
+  "referencias": [
+   "Atos 17:15-34"
+  ],
+  "nota": "Cidade moderna de Atenas, Grécia. Coordenada conferida por geocodificação.",
+  "nome_internacional": "Athens",
+  "nome_transliterado": "Athens"
+ },
+ {
+  "id": "cesareia-maritima",
+  "nome": "Cesareia Marítima",
+  "aliases": [
+   "Cesareia Marítima",
+   "Cesareia",
+   "Caesarea Maritima"
+  ],
+  "regiao": "Costa da Judeia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 32.5,
+  "longitude": 34.892,
+  "precisao": "localidade identificada",
+  "descricao": "Porto construído por Herodes, sede dos governadores romanos da Judeia; ali Pedro batizou Cornélio e Paulo ficou preso dois anos.",
+  "referencias": [
+   "Atos 10:1-48",
+   "Atos 23:23-35",
+   "Atos 25:1-12"
+  ],
+  "nota": "Sítio arqueológico do Parque Nacional de Cesareia, Israel. Coordenada da Wikipedia (32.5, 34.89167). Não confundir com Cesareia de Filipe.",
+  "nome_internacional": "Caesarea Maritima",
+  "nome_transliterado": "Caesarea Maritima"
+ },
+ {
+  "id": "jope",
+  "nome": "Jope",
+  "aliases": [
+   "Jope",
+   "Joppa",
+   "Jafa"
+  ],
+  "regiao": "Costa da Judeia",
+  "testamento": "AT e NT",
+  "tipo": "Cidade",
+  "latitude": 32.055,
+  "longitude": 34.755,
+  "precisao": "Aproximada",
+  "descricao": "Porto antigo do Mediterrâneo, de onde Jonas embarcou para Társis e onde Pedro ressuscitou Dorcas.",
+  "referencias": [
+   "Jonas 1:3",
+   "Atos 9:36-43",
+   "Atos 10:5-8"
+  ],
+  "nota": "Jafa antiga, hoje bairro de Tel Aviv, Israel. Coordenada aproximada da Jafa antiga (32.06, 34.77, geocodificação, ajustada para o núcleo histórico).",
+  "nome_internacional": "Joppa",
+  "nome_transliterado": "Joppa"
+ },
+ {
+  "id": "roma",
+  "nome": "Roma",
+  "aliases": [
+   "Roma",
+   "Rome"
+  ],
+  "regiao": "Itália",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 41.903,
+  "longitude": 12.496,
+  "precisao": "Aproximada",
+  "descricao": "Capital do Império Romano, onde Paulo chegou preso e pregou por dois anos; destinatária da carta aos Romanos.",
+  "referencias": [
+   "Atos 28:14-31",
+   "Romanos 1:7",
+   "Romanos 15:22-24"
+  ],
+  "nota": "Cidade moderna de Roma, Itália. Coordenada conferida por geocodificação. A presença de Pedro em Roma é tradição, não texto bíblico — por isso Pedro NÃO está listado em personagens.",
+  "nome_internacional": "Rome",
+  "nome_transliterado": "Rome"
+ },
+ {
+  "id": "ninive",
+  "nome": "Nínive",
+  "aliases": [
+   "Nínive",
+   "Nineveh",
+   "Ninua"
+  ],
+  "regiao": "Assíria",
+  "testamento": "AT",
+  "tipo": "Cidade",
+  "latitude": 36.359,
+  "longitude": 43.153,
+  "precisao": "localidade identificada",
+  "descricao": "Capital do Império Assírio, para onde Jonas foi enviado e contra a qual Naum profetizou.",
+  "referencias": [
+   "Jonas 1:2",
+   "Jonas 3:1-10",
+   "Naum 1:1",
+   "2 Reis 19:36"
+  ],
+  "nota": "Ruínas na margem oriental do Tigre, diante de Mossul, Iraque (montes de Kuyunjik e Nebi Yunus). Coordenada da Wikipedia (36.35944, 43.15278).",
+  "nome_internacional": "Nineveh",
+  "nome_transliterado": "Nineveh"
+ },
+ {
+  "id": "susa",
+  "nome": "Susa",
+  "aliases": [
+   "Susa",
+   "Susã",
+   "Shushan"
+  ],
+  "regiao": "Elão",
+  "testamento": "AT",
+  "tipo": "Cidade",
+  "latitude": 32.191,
+  "longitude": 48.258,
+  "precisao": "localidade identificada",
+  "descricao": "Capital de inverno do Império Persa, cenário do livro de Ester e da visão de Daniel 8.",
+  "referencias": [
+   "Ester 1:2",
+   "Neemias 1:1",
+   "Daniel 8:2"
+  ],
+  "nota": "Cidade moderna de Shush, província do Cuzistão, Irã. Identificada como Susã bíblica. Coordenada da Wikipedia (32.19056, 48.25778).",
+  "nome_internacional": "Susa",
+  "nome_transliterado": "Shushan"
+ },
+ {
+  "id": "ecbatana",
+  "nome": "Ecbatana",
+  "aliases": [
+   "Ecbatana",
+   "Acmetha",
+   "Hangmatana",
+   "Hamadã"
+  ],
+  "regiao": "Média",
+  "testamento": "AT",
+  "tipo": "Cidade",
+  "latitude": 34.806,
+  "longitude": 48.516,
+  "precisao": "identificação tradicional",
+  "descricao": "Capital da Média, onde foi encontrado o decreto de Dario que permitiu a reconstrução do templo.",
+  "referencias": [
+   "Esdras 6:1-2"
+  ],
+  "nota": "Identificada com Hamadã, no Irã, no sopé do monte Alvand. A identificação é tradicional e geralmente aceita. Coordenada da Wikipedia (34.80639, 48.51611).",
+  "nome_internacional": "Ecbatana",
+  "nome_transliterado": "Ecbatana"
+ },
+ {
+  "id": "eta",
+  "nome": "Etã",
+  "aliases": [
+   "Etã",
+   "Etham"
+  ],
+  "regiao": "Egito",
+  "testamento": "AT",
+  "tipo": "Localidade",
+  "latitude": 30.5475,
+  "longitude": 31.963611,
+  "precisao": "identificação geográfica discutida",
+  "descricao": "Etapa da jornada do Êxodo, na extremidade do deserto, entre Sucote e a travessia do mar. A localização é disputada entre os estudiosos.",
+  "referencias": [
+   "Êxodo 13:20",
+   "Números 33:6-8"
+  ],
+  "nota": "A identificação é disputada: a proposta principal do OpenBible.info (20%) é que Etã seria outro nome para Pitom, em Tell er Retaba, ponto usado aqui; outra proposta é Tell Abu Sefeh. Coordenada do OpenBible.info (pesquisa de 10/12/2026).",
+  "nome_internacional": "Etham",
+  "nome_transliterado": "Etham"
+ },
+ {
+  "id": "mara",
+  "nome": "Mara",
+  "aliases": [
+   "Mara",
+   "Marah"
+  ],
+  "regiao": "Sinai",
+  "testamento": "AT",
+  "tipo": "Localidade",
+  "latitude": 29.34604,
+  "longitude": 32.94284,
+  "precisao": "identificação geográfica discutida",
+  "descricao": "Parada da jornada do Êxodo onde as águas amargas foram tornadas doces pelo Senhor. Identificada tradicionalmente com Ain Hawarah, sem consenso.",
+  "referencias": [
+   "Êxodo 15:22-25",
+   "Números 33:8-9"
+  ],
+  "nota": "Identificação tradicional dominante: Ain Hawarah, com 40% no levantamento do OpenBible.info; outras propostas são Bir Mara e Uyun Musa. Coordenada do OpenBible.info (pesquisa de 10/12/2026).",
+  "nome_internacional": "Marah",
+  "nome_transliterado": "Marah"
+ },
+ {
+  "id": "elim",
+  "nome": "Elim",
+  "aliases": [
+   "Elim"
+  ],
+  "regiao": "Sinai",
+  "testamento": "AT",
+  "tipo": "Localidade",
+  "latitude": 29.254722,
+  "longitude": 32.915833,
+  "precisao": "identificação geográfica discutida",
+  "descricao": "Parada da jornada do Êxodo junto a doze fontes de água e setenta palmeiras, identificada ao longo do Wadi Gharandal.",
+  "referencias": [
+   "Êxodo 15:27",
+   "Números 33:9-10"
+  ],
+  "nota": "Identificado ao longo do Wadi Gharandal, com 55% no levantamento do OpenBible.info. Coordenada do OpenBible.info (pesquisa de 10/12/2026).",
+  "nome_internacional": "Elim",
+  "nome_transliterado": "Elim"
+ },
+ {
+  "id": "refidim",
+  "nome": "Refidim",
+  "aliases": [
+   "Refidim",
+   "Rephidim"
+  ],
+  "regiao": "Sinai",
+  "testamento": "AT",
+  "tipo": "Localidade",
+  "latitude": 28.623056,
+  "longitude": 33.880278,
+  "precisao": "identificação geográfica discutida",
+  "descricao": "Parada da jornada do Êxodo onde saiu água da rocha e Israel venceu Amaleque. A localização é disputada, entre o Wadi Rufaiyil e o Wadi Feiran.",
+  "referencias": [
+   "Êxodo 17:1-16",
+   "Êxodo 19:2",
+   "Números 33:14-15"
+  ],
+  "nota": "Ponto do Wadi Rufaiyil, com 40% no levantamento do OpenBible.info e preferência da pesquisa recente; a identificação tradicional é o Wadi Feiran, com 20%. Coordenada do OpenBible.info (pesquisa de 10/12/2026).",
+  "nome_internacional": "Rephidim",
+  "nome_transliterado": "Rephidim"
+ },
+ {
+  "id": "sitim",
+  "nome": "Sitim",
+  "aliases": [
+   "Sitim",
+   "Shittim",
+   "Abel-Sitim",
+   "Abel Shittim"
+  ],
+  "regiao": "Moabe",
+  "testamento": "AT",
+  "tipo": "Localidade",
+  "latitude": 31.84018,
+  "longitude": 35.67368,
+  "precisao": "identificação geográfica discutida",
+  "descricao": "Último acampamento de Israel a leste do Jordão, nas planícies de Moabe, de onde saíram os espias a Jericó e de onde o povo partiu para a travessia. Identificada com Tall el Hammam, sem consenso.",
+  "referencias": [
+   "Números 25:1",
+   "Josué 2:1",
+   "Josué 3:1"
+  ],
+  "nota": "Identificação dominante: Tall el Hammam, com 70% no levantamento do OpenBible.info; outra proposta é Tall Kafrayn, com 15%. Coordenada do OpenBible.info (pesquisa de 10/12/2026).",
+  "nome_internacional": "Shittim",
+  "nome_transliterado": "Shittim"
+ },
+ {
+  "id": "gilgal",
+  "nome": "Gilgal",
+  "aliases": [
+   "Gilgal"
+  ],
+  "regiao": "Canaã",
+  "testamento": "AT",
+  "tipo": "Localidade",
+  "latitude": 31.881883,
+  "longitude": 35.459969,
+  "precisao": "identificação geográfica discutida",
+  "descricao": "Primeiro acampamento de Israel a oeste do Jordão, onde foram levantadas as doze pedras do rio, o povo foi circuncidado, celebrou a Páscoa e o maná cessou. Identificada com Khirbet el Mefjir, sem consenso.",
+  "referencias": [
+   "Josué 4:19-20",
+   "Josué 5:9-12"
+  ],
+  "nota": "Candidato dominante: Khirbet el Mefjir, com 60% no levantamento do OpenBible.info. Coordenada do OpenBible.info (pesquisa de 10/12/2026).",
+  "nome_internacional": "Gilgal",
+  "nome_transliterado": "Gilgal"
+ },
+ {
+  "id": "seleucia",
+  "nome": "Selêucia",
+  "aliases": [
+   "Selêucia",
+   "Seleucia Pieria"
+  ],
+  "regiao": "Síria",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 36.12389,
+  "longitude": 35.92194,
+  "precisao": "localidade identificada",
+  "descricao": "Porto marítimo de Antioquia da Síria, de onde Paulo e Barnabé partiram para Chipre na primeira viagem missionária.",
+  "referencias": [
+   "Atos 13:4"
+  ],
+  "nota": "Ruínas junto à costa, ao sul de Antakya, na Turquia. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Seleucia Pieria",
+  "nome_transliterado": "Seleucia Pieria"
+ },
+ {
+  "id": "perge",
+  "nome": "Perge",
+  "aliases": [
+   "Perge",
+   "Perga"
+  ],
+  "regiao": "Panfília",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 36.96139,
+  "longitude": 30.85389,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade da Panfília visitada na primeira viagem missionária: aqui João Marcos se separou da equipe, e na volta Paulo e Barnabé anunciaram a palavra.",
+  "referencias": [
+   "Atos 13:13-14",
+   "Atos 14:25"
+  ],
+  "nota": "Ruínas escavadas perto de Aksu, Antália, Turquia. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Perga",
+  "nome_transliterado": "Perga"
+ },
+ {
+  "id": "antioquia-da-pisidia",
+  "nome": "Antioquia da Pisídia",
+  "aliases": [
+   "Antioquia da Pisídia",
+   "Pisidian Antioch",
+   "Antioch in Pisidia"
+  ],
+  "regiao": "Pisídia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 38.30611,
+  "longitude": 31.18917,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade da Pisídia onde Paulo pregou na sinagoga na primeira viagem missionária, com grande aceitação entre os gentios. Não confundir com Antioquia da Síria.",
+  "referencias": [
+   "Atos 13:14-52",
+   "Atos 14:21-23"
+  ],
+  "nota": "Ruínas a cerca de 1 km de Yalvaç, Turquia. Coordenada da Wikipedia, conferida com o OpenBible.info (pesquisa de 10/12/2026).",
+  "nome_internacional": "Pisidian Antioch",
+  "nome_transliterado": "Pisidian Antioch"
+ },
+ {
+  "id": "atalia",
+  "nome": "Átalia",
+  "aliases": [
+   "Átalia",
+   "Attalia",
+   "Antália",
+   "Antalya"
+  ],
+  "regiao": "Panfília",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 36.881272,
+  "longitude": 30.703614,
+  "precisao": "localidade identificada",
+  "descricao": "Porto da Panfília de onde Paulo e Barnabé navegaram de volta a Antioquia no fim da primeira viagem missionária, identificada com a moderna Antália.",
+  "referencias": [
+   "Atos 14:25-26"
+  ],
+  "nota": "Hoje Antália, Turquia; o núcleo antigo fica sob a cidade atual. Coordenada do OpenBible.info, com confiança muito alta na identificação (pesquisa de 10/12/2026).",
+  "nome_internacional": "Attalia",
+  "nome_transliterado": "Attalia"
+ },
+ {
+  "id": "troade",
+  "nome": "Trôade",
+  "aliases": [
+   "Trôade",
+   "Troas",
+   "Alexandria Troas"
+  ],
+  "regiao": "Mísia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 39.75167,
+  "longitude": 26.15861,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade portuária da Mísia onde Paulo teve a visão do macedônio, na segunda viagem, e onde Êutico caiu da janela e foi restaurado, na terceira.",
+  "referencias": [
+   "Atos 16:8-11",
+   "Atos 20:6-12"
+  ],
+  "nota": "Alexandria Troas, ruínas perto de Dalyan, Çanakkale, Turquia. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Troas",
+  "nome_transliterado": "Troas"
+ },
+ {
+  "id": "anfipolis",
+  "nome": "Anfípolis",
+  "aliases": [
+   "Anfípolis",
+   "Amphipolis"
+  ],
+  "regiao": "Macedônia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 40.81833,
+  "longitude": 23.84,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade da Macedônia, na Via Egnácia, de passagem na segunda viagem missionária, entre Filipos e Tessalônica.",
+  "referencias": [
+   "Atos 17:1"
+  ],
+  "nota": "Restos extensos junto à moderna Anfípolis, Serres, Grécia. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Amphipolis",
+  "nome_transliterado": "Amphipolis"
+ },
+ {
+  "id": "apolonia",
+  "nome": "Apolônia",
+  "aliases": [
+   "Apolônia",
+   "Apollonia"
+  ],
+  "regiao": "Macedônia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 40.643194,
+  "longitude": 23.489639,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade da Macedônia, na Via Egnácia, de passagem na segunda viagem missionária, entre Filipos e Tessalônica.",
+  "referencias": [
+   "Atos 17:1"
+  ],
+  "nota": "Sítio junto à moderna Nea Apollonia, ao sul do Lago Volvi, Grécia; o ponto do OpenBible.info é a placa que a tradição local aponta como o local da pregação de Paulo. A Wikipedia não traz coordenadas para esta Apolônia. Coordenada do OpenBible.info (pesquisa de 10/12/2026).",
+  "nome_internacional": "Apollonia",
+  "nome_transliterado": "Apollonia"
+ },
+ {
+  "id": "bereia",
+  "nome": "Bereia",
+  "aliases": [
+   "Bereia",
+   "Berea",
+   "Veria"
+  ],
+  "regiao": "Macedônia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 40.517,
+  "longitude": 22.2,
+  "precisao": "Aproximada",
+  "descricao": "Cidade da Macedônia onde os judeus receberam a palavra de boa vontade, examinando as Escrituras todos os dias, na segunda viagem missionária.",
+  "referencias": [
+   "Atos 17:10-13"
+  ],
+  "nota": "Hoje Veria, Grécia; a cidade antiga fica sob a atual. Coordenada arredondada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Berea",
+  "nome_transliterado": "Berea"
+ },
+ {
+  "id": "cencreia",
+  "nome": "Cencreia",
+  "aliases": [
+   "Cencreia",
+   "Cenchreae",
+   "Kechries"
+  ],
+  "regiao": "Acaia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 37.885,
+  "longitude": 22.9875,
+  "precisao": "localidade identificada",
+  "descricao": "Porto oriental de Corinto, de onde Paulo embarcou para a Síria no fim da segunda viagem missionária, depois de rapar a cabeça por causa de um voto.",
+  "referencias": [
+   "Atos 18:18"
+  ],
+  "nota": "Porto escavado em Kechries, Grécia. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Cenchreae",
+  "nome_transliterado": "Cenchreae"
+ },
+ {
+  "id": "assos",
+  "nome": "Assos",
+  "aliases": [
+   "Assos"
+  ],
+  "regiao": "Mísia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 39.48778,
+  "longitude": 26.33694,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade portuária da Mísia para onde Paulo foi por terra na terceira viagem, enquanto a equipe ia de navio, embarcando ali com eles.",
+  "referencias": [
+   "Atos 20:13-14"
+  ],
+  "nota": "Hoje Behramkale, Çanakkale, Turquia. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Assos",
+  "nome_transliterado": "Assos"
+ },
+ {
+  "id": "mitilene",
+  "nome": "Mitilene",
+  "aliases": [
+   "Mitilene",
+   "Mytilene"
+  ],
+  "regiao": "Ásia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 39.10361,
+  "longitude": 26.55472,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade e porto principal da ilha de Lesbos, escala da terceira viagem missionária no retorno a Jerusalém.",
+  "referencias": [
+   "Atos 20:14-15"
+  ],
+  "nota": "Cidade moderna de Mitilene, capital e porto de Lesbos, Grécia. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Mytilene",
+  "nome_transliterado": "Mytilene"
+ },
+ {
+  "id": "mileto",
+  "nome": "Mileto",
+  "aliases": [
+   "Mileto",
+   "Miletus"
+  ],
+  "regiao": "Ásia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 37.53028,
+  "longitude": 27.27833,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade portuária da Ásia de onde Paulo mandou chamar os presbíteros de Éfeso e se despediu deles na praia, na terceira viagem missionária.",
+  "referencias": [
+   "Atos 20:15-38"
+  ],
+  "nota": "Ruínas perto de Balat, Aydın, Turquia. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Miletus",
+  "nome_transliterado": "Miletus"
+ },
+ {
+  "id": "ptolemaida",
+  "nome": "Ptolemaida",
+  "aliases": [
+   "Ptolemaida",
+   "Ptolemais",
+   "Acre",
+   "Akko"
+  ],
+  "regiao": "Fenícia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 32.92778,
+  "longitude": 35.08167,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade portuária da Fenícia, a Acre dos tempos antigos com seu nome helenístico e romano, escala de um dia no retorno da terceira viagem missionária.",
+  "referencias": [
+   "Atos 21:7"
+  ],
+  "nota": "Hoje Acre (Akko), Israel; o monte da cidade antiga, Tel Akko, fica cerca de 1,5 km a leste da cidade velha. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Ptolemais",
+  "nome_transliterado": "Ptolemais"
+ },
+ {
+  "id": "mira",
+  "nome": "Mira",
+  "aliases": [
+   "Mira",
+   "Myra",
+   "Demre"
+  ],
+  "regiao": "Lícia",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 36.25917,
+  "longitude": 29.98528,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade portuária da Lícia onde, na viagem a Roma, o centurião transferiu Paulo e os demais prisioneiros para um navio de Alexandria que ia para a Itália.",
+  "referencias": [
+   "Atos 27:5-6"
+  ],
+  "nota": "Ruínas em Demre, Antália, Turquia. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Myra",
+  "nome_transliterado": "Myra"
+ },
+ {
+  "id": "belos-portos",
+  "nome": "Belos Portos",
+  "aliases": [
+   "Belos Portos",
+   "Fair Havens",
+   "Kaloi Limenes"
+  ],
+  "regiao": "Creta",
+  "testamento": "NT",
+  "tipo": "Porto",
+  "latitude": 34.929694,
+  "longitude": 24.800306,
+  "precisao": "localidade identificada",
+  "descricao": "Porto da costa sul de Creta, perto de Lasea, onde Paulo desaconselhou seguir viagem antes da tempestade que levou ao naufrágio em Malta.",
+  "referencias": [
+   "Atos 27:8-12"
+  ],
+  "nota": "Kaloi Limenes, na costa sul de Creta, Grécia; o nome grego significa literalmente belos portos. Coordenada do OpenBible.info, igual à da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Fair Havens",
+  "nome_transliterado": "Kaloi Limenes"
+ },
+ {
+  "id": "malta",
+  "nome": "Malta",
+  "aliases": [
+   "Malta",
+   "Melite"
+  ],
+  "regiao": "Malta",
+  "testamento": "NT",
+  "tipo": "Ilha",
+  "latitude": 35.9,
+  "longitude": 14.517,
+  "precisao": "Aproximada",
+  "descricao": "Ilha do Mediterrâneo onde o navio de Paulo naufragou e todos se salvaram, passando ali o inverno, na viagem a Roma. A identificação da Melite de Atos com Malta é a tradicional e a geralmente aceita.",
+  "referencias": [
+   "Atos 28:1-10"
+  ],
+  "nota": "A baía exata do naufrágio (Baía de São Paulo) é tradicional, não comprovada; o ponto é o da ilha. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Malta",
+  "nome_transliterado": "Melite"
+ },
+ {
+  "id": "siracusa",
+  "nome": "Siracusa",
+  "aliases": [
+   "Siracusa",
+   "Syracuse"
+  ],
+  "regiao": "Sicília",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 37.06917,
+  "longitude": 15.2875,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade da costa oriental da Sicília, escala de três dias na viagem de Paulo a Roma.",
+  "referencias": [
+   "Atos 28:12"
+  ],
+  "nota": "Siracusa moderna, Sicília, Itália; o núcleo antigo fica em Ortígia. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Syracuse",
+  "nome_transliterado": "Syracuse"
+ },
+ {
+  "id": "regio",
+  "nome": "Régio",
+  "aliases": [
+   "Régio",
+   "Rhegium",
+   "Reggio Calabria"
+  ],
+  "regiao": "Itália",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 38.11139,
+  "longitude": 15.66194,
+  "precisao": "localidade identificada",
+  "descricao": "Cidade do estreito de Messina, escala de um dia na viagem de Paulo a Roma, de onde o vento sul levou o navio a Putéoli no dia seguinte.",
+  "referencias": [
+   "Atos 28:13"
+  ],
+  "nota": "Hoje Reggio Calabria, Itália. Coordenada da Wikipedia (pesquisa de 10/12/2026).",
+  "nome_internacional": "Rhegium",
+  "nome_transliterado": "Rhegium"
+ },
+ {
+  "id": "puteoli",
+  "nome": "Putéoli",
+  "aliases": [
+   "Putéoli",
+   "Puteoli",
+   "Pozzuoli"
+  ],
+  "regiao": "Itália",
+  "testamento": "NT",
+  "tipo": "Cidade",
+  "latitude": 40.826,
+  "longitude": 14.121,
+  "precisao": "localidade identificada",
+  "descricao": "Grande porto da Itália onde Paulo desembarcou na viagem a Roma, encontrou irmãos e ficou com eles sete dias, antes de seguir por terra para Roma.",
+  "referencias": [
+   "Atos 28:13-14"
+  ],
+  "nota": "Hoje Pozzuoli, Itália. O ponto é o da área do porto antigo, reproduzido dos dados do OpenBible.info; o centro da cidade moderna fica cerca de 2 km a noroeste (pesquisa de 10/12/2026).",
+  "nome_internacional": "Puteoli",
+  "nome_transliterado": "Puteoli"
+ },
+ {
+  "aliases": [
+   "Ribla",
+   "Riblah",
+   "Ribleh",
+   "Rableh"
+  ],
+  "descricao": "Cidade no vale do rio Orontes, quartel-general de Nabucodonosor na Síria. Ali o rei Zedequias foi julgado e cegado e os sacerdotes e oficiais de Judá foram executados, na deportação de 586 a.C.",
+  "id": "ribla",
+  "latitude": 34.459547,
+  "longitude": 36.572623,
+  "nome": "Ribla",
+  "nome_internacional": "Riblah",
+  "nome_transliterado": "Rivlá",
+  "nota": "Ribleh (Rableh), Síria, na margem leste do Orontes. Coordenada do OpenBible.info (pesquisa de 11/12/2026), identificação com mais de 95% de confiança. Não confundir com a Ribla de Números 34:11, sítio distinto e não identificado.",
+  "precisao": "localidade identificada",
+  "referencias": [
+   "2 Reis 23:33",
+   "2 Reis 25:6",
+   "2 Reis 25:20-21",
+   "Jeremias 39:5",
+   "Jeremias 52:9-11",
+   "Jeremias 52:26-27"
+  ],
+  "regiao": "Síria",
+  "testamento": "AT",
+  "tipo": "Cidade"
+ }
+]

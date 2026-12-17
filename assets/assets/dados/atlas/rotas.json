@@ -1,0 +1,1120 @@
+{
+ "rotas": [
+  {
+   "id": "exodo-egito-moabe",
+   "titulo": "Êxodo e jornada de Israel até Moabe",
+   "personagens": [
+    "moises"
+   ],
+   "termos": [
+    "moisés",
+    "moises",
+    "êxodo",
+    "exodo",
+    "libertação de israel do egito",
+    "travessia do mar vermelho",
+    "jornada pelo deserto"
+   ],
+   "referencias": [
+    "Êxodo 12:37",
+    "Êxodo 13:17-22",
+    "Êxodo 14:1-31",
+    "Êxodo 15:22-27",
+    "Êxodo 16:1",
+    "Êxodo 17:1-7",
+    "Êxodo 19:1-2",
+    "Números 20:1",
+    "Números 21:10-20",
+    "Números 22:1",
+    "Números 33:5-49",
+    "Deuteronômio 1:1-5"
+   ],
+   "nota": "Reconstrução geográfica esquemática da saída do Egito e da jornada pelo deserto até as planícies de Moabe. A identificação de vários locais e o percurso exato são discutidos. A linha não deve ser interpretada como prova de uma rota única. Mara, Elim e Refidim entram com as identificações dominantes do OpenBible.info, todas discutidas (ver as notas de cada ponto). Pi-Hairote (Êxodo 14:2) não é um ponto próprio: as fontes geográficas não têm uma localização consensual para ele.",
+   "pontos": [
+    {
+     "nome": "Região de Gósen",
+     "latitude": 30.8,
+     "longitude": 31.8,
+     "precisao": "regional aproximada",
+     "referencias": [
+      "Gênesis 47:5-6",
+      "Êxodo 8:22"
+     ],
+     "nota": "Região associada à habitação dos israelitas no Egito.",
+     "nome_internacional": "Goshen region",
+     "nome_transliterado": "Goshen"
+    },
+    {
+     "nome": "Ramessés",
+     "latitude": 30.8,
+     "longitude": 31.9,
+     "precisao": "identificação geográfica discutida",
+     "referencias": [
+      "Êxodo 12:37"
+     ],
+     "nota": "Ponto de partida mencionado no relato bíblico.",
+     "nome_internacional": "Rameses",
+     "nome_transliterado": "Raamses"
+    },
+    {
+     "nome": "Sucote",
+     "latitude": 30.6,
+     "longitude": 32.1,
+     "precisao": "aproximada",
+     "referencias": [
+      "Êxodo 12:37",
+      "Êxodo 13:20"
+     ],
+     "nota": "Etapa inicial da saída do Egito.",
+     "nome_internacional": "Succoth",
+     "nome_transliterado": "Sukkot"
+    },
+    {
+     "nome": "Etã",
+     "latitude": 30.5475,
+     "longitude": 31.963611,
+     "precisao": "identificação geográfica discutida",
+     "referencias": [
+      "Êxodo 13:20",
+      "Números 33:6-8"
+     ],
+     "nota": "Etapa na extremidade do deserto, depois de Sucote. A identificação é disputada: a proposta principal do OpenBible.info (20%) é que Etã seria outro nome para Pitom, em Tell er Retaba, ponto usado aqui; outra proposta é Tell Abu Sefeh. Não há consenso sobre o local.",
+     "nome_internacional": "Etham",
+     "nome_transliterado": "Etham"
+    },
+    {
+     "nome": "Região da travessia do mar",
+     "latitude": 30.0,
+     "longitude": 32.5,
+     "precisao": "hipótese geográfica",
+     "referencias": [
+      "Êxodo 14:1-31",
+      "Êxodo 15:1-21"
+     ],
+     "nota": "O local exato da travessia é objeto de diferentes propostas. Antes da travessia, Israel acampou junto a Pi-Hairote (Êxodo 14:2), que não tem localização consensual nas fontes geográficas e por isso não é um ponto próprio nesta rota.",
+     "nome_internacional": "Sea crossing region",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Mara",
+     "latitude": 29.34604,
+     "longitude": 32.94284,
+     "precisao": "identificação geográfica discutida",
+     "referencias": [
+      "Êxodo 15:22-25",
+      "Números 33:8-9"
+     ],
+     "nota": "Depois de três dias pelo deserto de Sur, Israel encontrou águas amargas, tornadas doces pelo Senhor. Identificação tradicional dominante: Ain Hawarah, com 40% no levantamento do OpenBible.info, ponto usado aqui; outras propostas são Bir Mara e Uyun Musa.",
+     "nome_internacional": "Marah",
+     "nome_transliterado": "Marah"
+    },
+    {
+     "nome": "Elim",
+     "latitude": 29.254722,
+     "longitude": 32.915833,
+     "precisao": "identificação geográfica discutida",
+     "referencias": [
+      "Êxodo 15:27",
+      "Números 33:9-10"
+     ],
+     "nota": "Acampamento junto a doze fontes de água e setenta palmeiras. Identificado ao longo do Wadi Gharandal, com 55% no levantamento do OpenBible.info, ponto usado aqui.",
+     "nome_internacional": "Elim",
+     "nome_transliterado": "Elim"
+    },
+    {
+     "nome": "Deserto de Sim",
+     "latitude": 28.8,
+     "longitude": 33.4,
+     "precisao": "regional aproximada",
+     "referencias": [
+      "Êxodo 16:1"
+     ],
+     "nota": "Local associado à jornada e ao episódio do maná.",
+     "nome_internacional": "Wilderness of Sin",
+     "nome_transliterado": "Midbar Sin"
+    },
+    {
+     "nome": "Refidim",
+     "latitude": 28.623056,
+     "longitude": 33.880278,
+     "precisao": "identificação geográfica discutida",
+     "referencias": [
+      "Êxodo 17:1-16",
+      "Êxodo 19:2",
+      "Números 33:14-15"
+     ],
+     "nota": "Aqui faltou água, o Senhor fez sair água da rocha e Israel venceu Amaleque. Identificação disputada: o ponto usado é o Wadi Rufaiyil, com 40% no levantamento do OpenBible.info e preferência da pesquisa recente; a identificação tradicional é o Wadi Feiran, com 20%.",
+     "nome_internacional": "Rephidim",
+     "nome_transliterado": "Rephidim"
+    },
+    {
+     "nome": "Região do Sinai",
+     "latitude": 28.5,
+     "longitude": 33.9,
+     "precisao": "região aproximada",
+     "referencias": [
+      "Êxodo 19:1-2",
+      "Êxodo 20:1-17"
+     ],
+     "nota": "Região tradicionalmente associada à entrega da Lei. A localização exata do monte é debatida.",
+     "nome_internacional": "Sinai region",
+     "nome_transliterado": "Sinai"
+    },
+    {
+     "nome": "Cades-Barneia",
+     "latitude": 30.6,
+     "longitude": 34.4,
+     "precisao": "identificação aproximada",
+     "referencias": [
+      "Números 13:26",
+      "Números 20:1"
+     ],
+     "nota": "Local importante nos relatos da peregrinação e das decisões de Israel.",
+     "nome_internacional": "Kadesh-barnea",
+     "nome_transliterado": "Kadesh-barnea"
+    },
+    {
+     "nome": "Planícies de Moabe",
+     "latitude": 31.8,
+     "longitude": 35.7,
+     "precisao": "regional aproximada",
+     "referencias": [
+      "Números 22:1",
+      "Deuteronômio 34:1-5"
+     ],
+     "nota": "Região onde Israel acampou antes da entrada em Canaã. Aqui termina esta rota associada à jornada de Moisés.",
+     "nome_internacional": "Plains of Moab",
+     "nome_transliterado": "Arvot Moav"
+    }
+   ]
+  },
+  {
+   "id": "entrada-canaa-josue",
+   "titulo": "Entrada em Canaã sob a liderança de Josué",
+   "termos": [
+    "josué",
+    "josue",
+    "conquista de canaã",
+    "conquista de canaa",
+    "entrada em canaã",
+    "entrada em canaa",
+    "jericó",
+    "jerico"
+   ],
+   "referencias": [
+    "Josué 1:1-9",
+    "Josué 2:1",
+    "Josué 3:1-17",
+    "Josué 4:1-24",
+    "Josué 5:9-12",
+    "Josué 6:1-27"
+   ],
+   "nota": "Esta etapa é distinta da jornada de Moisés. O relato bíblico apresenta a entrada em Canaã sob a liderança de Josué, após a permanência nas planícies de Moabe. Sitim e Gilgal entram com as identificações dominantes do OpenBible.info, ambas discutidas (ver as notas de cada ponto).",
+   "pontos": [
+    {
+     "nome": "Planícies de Moabe",
+     "latitude": 31.8,
+     "longitude": 35.7,
+     "precisao": "regional aproximada",
+     "referencias": [
+      "Números 22:1",
+      "Josué 1:1-2"
+     ],
+     "nota": "Região de partida para a etapa da entrada em Canaã.",
+     "nome_internacional": "Plains of Moab",
+     "nome_transliterado": "Arvot Moav"
+    },
+    {
+     "nome": "Sitim",
+     "latitude": 31.84018,
+     "longitude": 35.67368,
+     "precisao": "identificação geográfica discutida",
+     "referencias": [
+      "Números 25:1",
+      "Josué 2:1",
+      "Josué 3:1"
+     ],
+     "nota": "Último acampamento de Israel a leste do Jordão: daqui saíram os espias a Jericó e daqui o povo partiu para a travessia. Identificação dominante: Tall el Hammam, com 70% no levantamento do OpenBible.info, ponto usado aqui; outra proposta é Tall Kafrayn, com 15%.",
+     "nome_internacional": "Shittim",
+     "nome_transliterado": "Shittim"
+    },
+    {
+     "nome": "Rio Jordão — região de travessia",
+     "latitude": 31.9,
+     "longitude": 35.55,
+     "precisao": "aproximada",
+     "referencias": [
+      "Josué 3:1-17",
+      "Josué 4:1-24"
+     ],
+     "nota": "O texto bíblico relata a travessia do Jordão. O ponto exato representado é aproximado.",
+     "nome_internacional": "Jordan River crossing region",
+     "nome_transliterado": "Yarden"
+    },
+    {
+     "nome": "Gilgal",
+     "latitude": 31.881883,
+     "longitude": 35.459969,
+     "precisao": "identificação geográfica discutida",
+     "referencias": [
+      "Josué 4:19-20",
+      "Josué 5:9-12"
+     ],
+     "nota": "Primeiro acampamento a oeste do Jordão: aqui foram levantadas as doze pedras do rio, o povo foi circuncidado e celebrou a Páscoa, e o maná cessou. Candidato dominante: Khirbet el Mefjir, com 60% no levantamento do OpenBible.info, ponto usado aqui.",
+     "nome_internacional": "Gilgal",
+     "nome_transliterado": "Gilgal"
+    },
+    {
+     "nome": "Jericó",
+     "latitude": 31.871,
+     "longitude": 35.444,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Josué 5:13-15",
+      "Josué 6:1-27"
+     ],
+     "nota": "Cidade associada ao primeiro grande episódio da conquista narrada em Josué.",
+     "nome_internacional": "Jericho",
+     "nome_transliterado": "Yeriho"
+    }
+   ]
+  },
+  {
+   "id": "paulo-primeira-viagem",
+   "titulo": "Primeira viagem missionária de Paulo",
+   "personagens": [
+    "paulo"
+   ],
+   "termos": [
+    "paulo",
+    "saulo",
+    "primeira viagem",
+    "viagem missionária",
+    "viagem missionaria",
+    "barnabé",
+    "barnabe",
+    "chipre"
+   ],
+   "referencias": [
+    "Atos 13:1-14:28"
+   ],
+   "nota": "Reconstrução esquemática da primeira viagem missionária, de Antioquia da Síria a Chipre e às cidades do sul da Galácia, com a volta pelo mesmo caminho, como narra Atos 13–14. As coordenadas das cidades já identificadas vêm das localidades do Atlas; Selêucia, Perge, Antioquia da Pisídia e Átalia foram pesquisadas no OpenBible.info e na Wikipedia (ver as notas de cada ponto).",
+   "pontos": [
+    {
+     "nome": "Antioquia",
+     "latitude": 36.202,
+     "longitude": 36.159,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 13:1-3"
+     ],
+     "nota": "Antioquia da Síria, a igreja que enviou Barnabé e Saulo, separados pelo Espírito Santo para a obra.",
+     "nome_internacional": "Antioch",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Selêucia",
+     "latitude": 36.12389,
+     "longitude": 35.92194,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 13:4"
+     ],
+     "nota": "Porto de Antioquia da Síria, de onde Barnabé e Saulo navegaram para Chipre. Identificação segura (Wikipedia, verbete Seleucia Pieria).",
+     "nome_internacional": "Seleucia Pieria",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Salamina",
+     "latitude": 35.18,
+     "longitude": 33.903,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 13:5"
+     ],
+     "nota": "Primeira parada em Chipre: anunciaram a palavra nas sinagogas dos judeus, tendo João Marcos como auxiliar.",
+     "nome_internacional": "Salamis",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Pafos",
+     "latitude": 34.76,
+     "longitude": 32.407,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 13:6-12"
+     ],
+     "nota": "Do outro lado da ilha: o encontro com o procônsul Sérgio Paulo e o mago Elimas.",
+     "nome_internacional": "Paphos",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Perge",
+     "latitude": 36.96139,
+     "longitude": 30.85389,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 13:13-14",
+      "Atos 14:25"
+     ],
+     "nota": "Na Panfília: aqui João Marcos se separou e voltou a Jerusalém. Na viagem de volta, Paulo e Barnabé anunciaram a palavra nesta cidade. Ruínas escavadas perto de Aksu, Antália (Wikipedia, verbete Perga).",
+     "nome_internacional": "Perga",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Antioquia da Pisídia",
+     "latitude": 38.30611,
+     "longitude": 31.18917,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 13:14-52"
+     ],
+     "nota": "O sermão na sinagoga e a virada para os gentios. Cidade distinta de Antioquia da Síria: ruínas a cerca de 1 km de Yalvaç (Wikipedia e OpenBible.info, com o mesmo ponto).",
+     "nome_internacional": "Pisidian Antioch",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Icônio",
+     "latitude": 37.871,
+     "longitude": 32.508,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 14:1-7"
+     ],
+     "nota": "Pregação na sinagoga, sinais e a trama para apedrejá-los, da qual fugiram.",
+     "nome_internacional": "Iconium",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Listra",
+     "latitude": 37.602,
+     "longitude": 32.338,
+     "precisao": "identificação geográfica discutida",
+     "referencias": [
+      "Atos 14:8-20"
+     ],
+     "nota": "A cura do homem aleijado de nascença, a tentativa de oferecer sacrifícios a Barnabé e Paulo, e o apedrejamento de Paulo.",
+     "nome_internacional": "Lystra",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Derbe",
+     "latitude": 37.349,
+     "longitude": 33.362,
+     "precisao": "identificação geográfica discutida",
+     "referencias": [
+      "Atos 14:20-21"
+     ],
+     "nota": "Ponto mais distante da viagem: aqui fizeram muitos discípulos e daqui começaram a volta.",
+     "nome_internacional": "Derbe",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Listra",
+     "latitude": 37.602,
+     "longitude": 32.338,
+     "precisao": "identificação geográfica discutida",
+     "referencias": [
+      "Atos 14:21"
+     ],
+     "nota": "Na viagem de volta, passaram de novo por Listra, confirmando os discípulos.",
+     "nome_internacional": "Lystra",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Icônio",
+     "latitude": 37.871,
+     "longitude": 32.508,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 14:21"
+     ],
+     "nota": "Na viagem de volta, passaram de novo por Icônio.",
+     "nome_internacional": "Iconium",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Antioquia da Pisídia",
+     "latitude": 38.30611,
+     "longitude": 31.18917,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 14:21-23"
+     ],
+     "nota": "Na viagem de volta: exortaram os discípulos a permanecer na fé e constituíram presbíteros em cada igreja.",
+     "nome_internacional": "Pisidian Antioch",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Perge",
+     "latitude": 36.96139,
+     "longitude": 30.85389,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 14:25"
+     ],
+     "nota": "Na viagem de volta, anunciaram a palavra em Perge antes de descer a Átalia.",
+     "nome_internacional": "Perga",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Átalia",
+     "latitude": 36.881272,
+     "longitude": 30.703614,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 14:25-26"
+     ],
+     "nota": "Porto de onde navegaram de volta a Antioquia. Identificada com a moderna Antália, com confiança muito alta no OpenBible.info, ponto usado aqui.",
+     "nome_internacional": "Attalia",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Antioquia",
+     "latitude": 36.202,
+     "longitude": 36.159,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 14:26-28"
+     ],
+     "nota": "Retorno a Antioquia da Síria: reuniram a igreja e relataram o que Deus fizera, e ficaram ali muito tempo com os discípulos.",
+     "nome_internacional": "Antioch",
+     "nome_transliterado": null
+    }
+   ]
+  },
+  {
+   "id": "paulo-segunda-viagem",
+   "titulo": "Segunda viagem missionária de Paulo",
+   "personagens": [
+    "paulo"
+   ],
+   "termos": [
+    "paulo",
+    "saulo",
+    "segunda viagem",
+    "viagem missionária",
+    "viagem missionaria",
+    "silas",
+    "timóteo",
+    "timoteo",
+    "macedônia",
+    "macedonia"
+   ],
+   "referencias": [
+    "Atos 15:36-18:22"
+   ],
+   "nota": "Reconstrução esquemática da segunda viagem missionária, de Antioquia às igrejas da Galácia, à Macedônia e à Acaia, com o retorno por Éfeso, Cesareia e Jerusalém, como narra Atos 15:36–18:22. Trôade, Anfípolis, Apolônia, Bereia e Cencreia foram pesquisadas no OpenBible.info e na Wikipedia (ver as notas de cada ponto); as demais coordenadas vêm das localidades do Atlas.",
+   "pontos": [
+    {
+     "nome": "Antioquia",
+     "latitude": 36.202,
+     "longitude": 36.159,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 15:35-41"
+     ],
+     "nota": "Partida de Antioquia da Síria com Silas, passando pela Síria e Cilícia fortalecendo as igrejas.",
+     "nome_internacional": "Antioch",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Derbe",
+     "latitude": 37.349,
+     "longitude": 33.362,
+     "precisao": "identificação geográfica discutida",
+     "referencias": [
+      "Atos 16:1"
+     ],
+     "nota": "Revisita às igrejas da primeira viagem, entregando as decisões do concílio de Jerusalém.",
+     "nome_internacional": "Derbe",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Listra",
+     "latitude": 37.602,
+     "longitude": 32.338,
+     "precisao": "identificação geográfica discutida",
+     "referencias": [
+      "Atos 16:1-5"
+     ],
+     "nota": "Aqui Timóteo se juntou à equipe. Daqui atravessaram a Frígia e a Galácia, impedidos pelo Espírito de anunciar na Ásia e de entrar na Bitínia.",
+     "nome_internacional": "Lystra",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Trôade",
+     "latitude": 39.75167,
+     "longitude": 26.15861,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 16:8-11"
+     ],
+     "nota": "De noite, Paulo viu o macedônio pedindo: passa à Macedônia e ajuda-nos. Identificada com Alexandria Troas (Wikipedia).",
+     "nome_internacional": "Troas",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Filipos",
+     "latitude": 41.013,
+     "longitude": 24.286,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 16:12-40"
+     ],
+     "nota": "Primeira cidade da Macedônia: a conversão de Lídia, a libertação da jovem adivinhadora, a prisão e o carcereiro. Atos 16:10-11 cita antes a travessia por Samotrácia e a escala em Neápolis, que não são pontos desta rota.",
+     "nome_internacional": "Philippi",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Anfípolis",
+     "latitude": 40.81833,
+     "longitude": 23.84,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 17:1"
+     ],
+     "nota": "Cidade de passagem na Via Egnácia, entre Filipos e Tessalônica (Wikipedia, verbete Amphipolis).",
+     "nome_internacional": "Amphipolis",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Apolônia",
+     "latitude": 40.643194,
+     "longitude": 23.489639,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 17:1"
+     ],
+     "nota": "Cidade de passagem na Via Egnácia. Identificação única e de confiança muito alta no OpenBible.info, ponto usado aqui; a Wikipedia não traz coordenadas para esta Apolônia.",
+     "nome_internacional": "Apollonia",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Tessalônica",
+     "latitude": 40.64,
+     "longitude": 22.937,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 17:1-9"
+     ],
+     "nota": "Três sábados argumentando na sinagoga; a perseguição o levou a sair de noite para Bereia.",
+     "nome_internacional": "Thessalonica",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Bereia",
+     "latitude": 40.517,
+     "longitude": 22.2,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 17:10-13"
+     ],
+     "nota": "Os bereanos examinaram as Escrituras todos os dias. Identificada com a moderna Veria; a coordenada é a arredondada que a Wikipedia traz para a cidade.",
+     "nome_internacional": "Berea",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Atenas",
+     "latitude": 37.976,
+     "longitude": 23.736,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 17:15-34"
+     ],
+     "nota": "Paulo levado por mar até Atenas: o discurso no Areópago diante do altar ao deus desconhecido.",
+     "nome_internacional": "Athens",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Corinto",
+     "latitude": 37.906,
+     "longitude": 22.879,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 18:1-18"
+     ],
+     "nota": "Um ano e seis meses ensinando: Áquila e Priscila, Crispo, o tribunal de Gálio.",
+     "nome_internacional": "Corinth",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Cencreia",
+     "latitude": 37.885,
+     "longitude": 22.9875,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 18:18"
+     ],
+     "nota": "Porto oriental de Corinto, de onde Paulo embarcou para a Síria, tendo rapado a cabeça por causa de um voto. Identificada com Kechries (Wikipedia).",
+     "nome_internacional": "Cenchreae",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Éfeso",
+     "latitude": 37.944,
+     "longitude": 27.341,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 18:19-21"
+     ],
+     "nota": "Escala breve na viagem de volta: Paulo argumentou na sinagoga e seguiu viagem, deixando Áquila e Priscila na cidade.",
+     "nome_internacional": "Ephesus",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Cesareia Marítima",
+     "latitude": 32.5,
+     "longitude": 34.892,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 18:22"
+     ],
+     "nota": "Desembarque no retorno: daqui Paulo subiu a Jerusalém.",
+     "nome_internacional": "Caesarea Maritima",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Jerusalém",
+     "latitude": 31.778,
+     "longitude": 35.235,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 18:22"
+     ],
+     "nota": "Subiu e saudou a igreja, e desceu a Antioquia, encerrando a viagem.",
+     "nome_internacional": "Jerusalem",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Antioquia",
+     "latitude": 36.202,
+     "longitude": 36.159,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 18:22"
+     ],
+     "nota": "Fim da segunda viagem, de volta a Antioquia da Síria.",
+     "nome_internacional": "Antioch",
+     "nome_transliterado": null
+    }
+   ]
+  },
+  {
+   "id": "paulo-terceira-viagem",
+   "titulo": "Terceira viagem missionária de Paulo",
+   "personagens": [
+    "paulo"
+   ],
+   "termos": [
+    "paulo",
+    "saulo",
+    "terceira viagem",
+    "viagem missionária",
+    "viagem missionaria",
+    "éfeso",
+    "efeso",
+    "mileto"
+   ],
+   "referencias": [
+    "Atos 18:23-21:17"
+   ],
+   "nota": "Reconstrução esquemática da terceira viagem missionária: o longo período em Éfeso, a passagem pela Macedônia e pela Grécia e o retorno costeando a Ásia até Jerusalém, como narra Atos 18:23–21:17. Assos, Mitilene, Mileto e Ptolemaida foram pesquisadas no OpenBible.info e na Wikipedia (ver as notas de cada ponto); as demais coordenadas vêm das localidades do Atlas.",
+   "pontos": [
+    {
+     "nome": "Antioquia",
+     "latitude": 36.202,
+     "longitude": 36.159,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 18:23"
+     ],
+     "nota": "Partida de Antioquia da Síria, percorrendo a Galácia e a Frígia e fortalecendo todos os discípulos.",
+     "nome_internacional": "Antioch",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Éfeso",
+     "latitude": 37.944,
+     "longitude": 27.341,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 19:1-20:1"
+     ],
+     "nota": "O centro da viagem: cerca de três anos de ensino, a escola de Tirano, os filhos de Ceva e o tumulto de Demétrio e dos ourives de Ártemis.",
+     "nome_internacional": "Ephesus",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Filipos",
+     "latitude": 41.013,
+     "longitude": 24.286,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 20:1-2"
+     ],
+     "nota": "Depois do tumulto, Paulo atravessou a Macedônia exortando os discípulos. Atos 20:1-2 fala da região, sem nomear a cidade nesta passagem; Filipos, a cidade macedônia da segunda viagem, representa a etapa aqui e é nomeada no retorno, em Atos 20:6.",
+     "nome_internacional": "Philippi",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Corinto",
+     "latitude": 37.906,
+     "longitude": 22.879,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 20:2-3"
+     ],
+     "nota": "Três meses na Grécia. Descoberta a conspiração contra ele, decidiu voltar pela Macedônia em vez de embarcar para a Síria.",
+     "nome_internacional": "Corinth",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Filipos",
+     "latitude": 41.013,
+     "longitude": 24.286,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 20:6"
+     ],
+     "nota": "No retorno, embarcou em Filipos depois da Festa dos Pães Ázimos, com a equipe já adiante em Trôade.",
+     "nome_internacional": "Philippi",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Trôade",
+     "latitude": 39.75167,
+     "longitude": 26.15861,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 20:6-12"
+     ],
+     "nota": "Sete dias na cidade: a vigília do primeiro dia da semana e a queda e restauração de Êutico.",
+     "nome_internacional": "Troas",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Assos",
+     "latitude": 39.48778,
+     "longitude": 26.33694,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 20:13-14"
+     ],
+     "nota": "Paulo foi por terra até Assos, enquanto a equipe ia de navio, e ali embarcou com eles (Wikipedia, verbete Assos).",
+     "nome_internacional": "Assos",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Mitilene",
+     "latitude": 39.10361,
+     "longitude": 26.55472,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 20:14-15"
+     ],
+     "nota": "Escala na ilha de Lesbos. No trecho seguinte o texto cita Quios e Samos (Atos 20:15), que não são pontos desta rota.",
+     "nome_internacional": "Mytilene",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Mileto",
+     "latitude": 37.53028,
+     "longitude": 27.27833,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 20:15-38"
+     ],
+     "nota": "Daqui Paulo mandou chamar os presbíteros de Éfeso e se despediu deles na praia. No trecho seguinte o texto cita Cos, Rodes e Pátara (Atos 21:1-2), que não são pontos desta rota. Ruínas perto de Balat (Wikipedia, verbete Miletus).",
+     "nome_internacional": "Miletus",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Tiro",
+     "latitude": 33.271,
+     "longitude": 35.2,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 21:3-6"
+     ],
+     "nota": "Sete dias com os discípulos, que pelo Espírito diziam a Paulo que não subisse a Jerusalém.",
+     "nome_internacional": "Tyre",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Ptolemaida",
+     "latitude": 32.92778,
+     "longitude": 35.08167,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 21:7"
+     ],
+     "nota": "Um dia com os irmãos. Ptolemaida é a cidade de Acre/Aco, com seu nome helenístico e romano (Wikipedia, verbete de Acre).",
+     "nome_internacional": "Ptolemais",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Cesareia Marítima",
+     "latitude": 32.5,
+     "longitude": 34.892,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 21:8-16"
+     ],
+     "nota": "Dias na casa de Filipe, o evangelista: a profecia de Ágabo com o cinto de Paulo.",
+     "nome_internacional": "Caesarea Maritima",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Jerusalém",
+     "latitude": 31.778,
+     "longitude": 35.235,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 21:17"
+     ],
+     "nota": "Chegada a Jerusalém, recebido de bom grado pelos irmãos: termina a terceira viagem.",
+     "nome_internacional": "Jerusalem",
+     "nome_transliterado": null
+    }
+   ]
+  },
+  {
+   "id": "paulo-viagem-roma",
+   "titulo": "Viagem de Paulo a Roma como prisioneiro",
+   "personagens": [
+    "paulo"
+   ],
+   "termos": [
+    "paulo",
+    "saulo",
+    "roma",
+    "naufrágio",
+    "naufragio",
+    "malta",
+    "prisioneiro"
+   ],
+   "referencias": [
+    "Atos 27:1-28:16"
+   ],
+   "nota": "Reconstrução esquemática da viagem de Paulo, prisioneiro, de Cesareia a Roma, com o naufrágio em Malta, como narram Atos 27–28. Mira, Belos Portos, Siracusa, Régio e Putéoli foram pesquisadas no OpenBible.info e na Wikipedia (ver as notas de cada ponto); as demais coordenadas vêm das localidades do Atlas. O percurso no mar é uma linha esquemática entre os portos citados no texto, não a derrota exata do navio.",
+   "pontos": [
+    {
+     "nome": "Cesareia Marítima",
+     "latitude": 32.5,
+     "longitude": 34.892,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 27:1-2"
+     ],
+     "nota": "Paulo e outros prisioneiros foram entregues ao centurião Júlio e embarcaram num navio de Adramítio.",
+     "nome_internacional": "Caesarea Maritima",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Sidom",
+     "latitude": 33.563,
+     "longitude": 35.368,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 27:3"
+     ],
+     "nota": "Primeira escala: Júlio tratou Paulo com humanidade e permitiu que fosse ver os amigos.",
+     "nome_internacional": "Sidon",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Mira",
+     "latitude": 36.25917,
+     "longitude": 29.98528,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 27:5-6"
+     ],
+     "nota": "Na Lícia, o centurião achou um navio de Alexandria que ia para a Itália e transferiu os prisioneiros para ele. Antes, o texto cita a navegação junto a Chipre e pela Cilícia e Panfília, sem nova parada. Ruínas em Demre (Wikipedia, verbete Myra).",
+     "nome_internacional": "Myra",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Belos Portos",
+     "latitude": 34.929694,
+     "longitude": 24.800306,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 27:8-12"
+     ],
+     "nota": "Na costa sul de Creta, perto de Lasea: aqui Paulo desaconselhou seguir viagem, mas o centurião decidiu tentar invernar em Fenice. O nome grego, Kaloi Limenes, significa literalmente belos portos, e o ponto do OpenBible.info coincide com o da Wikipedia. Antes de Creta, o texto cita Cnido (Atos 27:7), que não é ponto desta rota.",
+     "nome_internacional": "Fair Havens",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Malta",
+     "latitude": 35.9,
+     "longitude": 14.517,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 28:1-10"
+     ],
+     "nota": "Depois de catorze noites à deriva, o navio se desfez e todos se salvaram na ilha, onde passaram o inverno. A identificação da Melite de Atos com Malta é a tradicional e a geralmente aceita; a baía exata do naufrágio é tradicional, não comprovada. O ponto é o da ilha na Wikipedia.",
+     "nome_internacional": "Malta",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Siracusa",
+     "latitude": 37.06917,
+     "longitude": 15.2875,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 28:12"
+     ],
+     "nota": "Na Sicília, num navio de Alexandria que invernara em Malta: ficaram três dias (Wikipedia, verbete Syracuse, Italy).",
+     "nome_internacional": "Syracuse",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Régio",
+     "latitude": 38.11139,
+     "longitude": 15.66194,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 28:13"
+     ],
+     "nota": "No estreito de Messina: depois de um dia, soprou o vento sul e no dia seguinte chegaram a Putéoli. Identificada com Reggio Calabria (Wikipedia).",
+     "nome_internacional": "Rhegium",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Putéoli",
+     "latitude": 40.826,
+     "longitude": 14.121,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "Atos 28:13-14"
+     ],
+     "nota": "Desembarque na Itália: encontraram irmãos e ficaram com eles sete dias. O ponto usado é o da área do porto antigo de Pozzuoli, reproduzido dos dados do OpenBible.info; o centro da cidade moderna fica cerca de 2 km a noroeste.",
+     "nome_internacional": "Puteoli",
+     "nome_transliterado": null
+    },
+    {
+     "nome": "Roma",
+     "latitude": 41.903,
+     "longitude": 12.496,
+     "precisao": "aproximada",
+     "referencias": [
+      "Atos 28:14-16"
+     ],
+     "nota": "De Putéoli, por terra até Roma. No caminho, irmãos vieram ao encontro até o Fórum de Ápio e as Três Tabernas (Atos 28:15), que não são pontos desta rota.",
+     "nome_internacional": "Rome",
+     "nome_transliterado": null
+    }
+   ]
+  },
+  {
+   "id": "exilio-jerusalem-babilonia",
+   "titulo": "Rota do Exílio — de Jerusalém à Babilônia",
+   "personagens": [
+    "daniel"
+   ],
+   "termos": [
+    "exílio",
+    "cativeiro",
+    "babilônia",
+    "daniel",
+    "zedequias"
+   ],
+   "referencias": [
+    "Daniel 1:1-7",
+    "2 Reis 24:10-16",
+    "2 Reis 25:1-21",
+    "Jeremias 52:1-34"
+   ],
+   "nota": "As deportações de Judá para a Babilônia em três ondas: 605 a.C. (Daniel e os jovens da nobreza), 597 a.C. (o rei Joaquim) e 586 a.C. (Zedequias, com a destruição de Jerusalém e do templo). Ribla, quartel de Nabucodonosor na Síria, é citada no texto só em 586, para o julgamento de Zedequias e a execução dos oficiais; o traçado entre Ribla e a Babilônia segue o arco do Crescente Fértil e é a rota provável (reconstrução histórica), com cerca de 1.400 km e meses de marcha.",
+   "pontos": [
+    {
+     "nome": "Jerusalém",
+     "latitude": 31.778,
+     "longitude": 35.235,
+     "precisao": "Aproximada",
+     "referencias": [
+      "Daniel 1:1-2",
+      "2 Reis 25:1-7"
+     ],
+     "nota": "De onde partiram os deportados das três ondas do exílio: 605, 597 e 586 a.C.",
+     "nome_internacional": "Jerusalem",
+     "nome_transliterado": "Yerushalayim"
+    },
+    {
+     "nome": "Ribla",
+     "latitude": 34.459547,
+     "longitude": 36.572623,
+     "precisao": "localidade identificada",
+     "referencias": [
+      "2 Reis 25:6",
+      "2 Reis 25:20-21",
+      "Jeremias 39:5"
+     ],
+     "nota": "Quartel de Nabucodonosor na Síria. Em 586, Zedequias foi julgado e cegado aqui e os oficiais executados. Nas deportações de 605 e 597 o texto não menciona Ribla: a passagem por aqui nesses anos é reconstrução provável, não texto.",
+     "nome_internacional": "Riblah",
+     "nome_transliterado": "Rivlá"
+    },
+    {
+     "nome": "Babilônia",
+     "latitude": 32.542,
+     "longitude": 44.421,
+     "precisao": "Aproximada",
+     "referencias": [
+      "Salmos 137:1",
+      "Ezequiel 1:1-3"
+     ],
+     "nota": "Destino dos cativos, junto aos rios da Babilônia, onde Ezequiel profetizou entre os exilados.",
+     "nome_internacional": "Babylon",
+     "nome_transliterado": "Bavel"
+    }
+   ]
+  },
+  {
+   "id": "retorno-babilonia-jerusalem",
+   "titulo": "Rota do Retorno — da Babilônia a Jerusalém",
+   "termos": [
+    "retorno",
+    "exílio",
+    "ciro",
+    "zorobabel",
+    "restauração"
+   ],
+   "referencias": [
+    "Esdras 1:1-4",
+    "Esdras 2:1-70",
+    "Esdras 7:9"
+   ],
+   "nota": "Sob o decreto de Ciro (538 a.C.), os exilados voltaram em ondas: primeiro Sesbazar, depois Zorobabel e o sacerdote Jesuá, com 42.360 pessoas (Ed 2:64). Esdras 1–2 não registra itinerário, duração nem paradas, e nenhuma fonte nomeia paradas intermediárias dessa viagem: por isso a rota é direta, sem etapas inventadas. Como comparação de duração, a viagem posterior de Esdras (458 a.C.) levou cerca de quatro meses (Ed 7:9), pelo mesmo arco do Crescente Fértil.",
+   "pontos": [
+    {
+     "nome": "Babilônia",
+     "latitude": 32.542,
+     "longitude": 44.421,
+     "precisao": "Aproximada",
+     "referencias": [
+      "Esdras 1:1-4"
+     ],
+     "nota": "De onde partiram os que voltaram, sob o decreto de Ciro.",
+     "nome_internacional": "Babylon",
+     "nome_transliterado": "Bavel"
+    },
+    {
+     "nome": "Jerusalém",
+     "latitude": 31.778,
+     "longitude": 35.235,
+     "precisao": "Aproximada",
+     "referencias": [
+      "Esdras 2:1",
+      "Esdras 6:14-15"
+     ],
+     "nota": "Destino do retorno: a reconstrução do templo e da cidade.",
+     "nome_internacional": "Jerusalem",
+     "nome_transliterado": "Yerushalayim"
+    }
+   ]
+  }
+ ]
+}

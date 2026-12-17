@@ -1,0 +1,599 @@
+{
+  "versao": "1.0",
+  "idioma": "grego",
+  "lote": "001",
+  "observacao": "Propostas de tradução em português brasileiro. Todas pendentes de revisão humana.",
+  "total_registros": 30,
+  "registros": [
+    {
+      "id_registro": "TBESG-000126",
+      "idioma": "grego",
+      "forma_original": "ἄθλησις",
+      "transliteracao_original": "athlēsis",
+      "gloss_original": "struggle",
+      "definicao_original": " <b>ἄθλησις</b>, -εως, ἡ <BR /> (ἀθλέω), <BR /><b>a contest, combat</b>, esp. of athletes; figuratively, <b>a struggle</b>: <ref='Heb.10.32'>Heb.10:32</ref> (for exx., see MM, <i>VGT</i>, see word).†<BR /> (AS)",
+      "classe_lexical": "G:N-F",
+      "referencias_originais": [
+        "Heb.10.32"
+      ],
+      "traducao_proposta": "luta; combate; luta intensa",
+      "sentidos_alternativos": "disputa; combate; luta",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000127",
+      "idioma": "grego",
+      "forma_original": "ἀθυμέω",
+      "transliteracao_original": "athumeō",
+      "gloss_original": "be discouraged",
+      "definicao_original": "<b>ἀθυμέω</b>, -ῶ (ἄ-θυμος, <b>without heart</b>), <BR /> [in LXX for חרה, etc. ;] <BR /><b>to be disheartened</b>: <ref='Col.3.21.'>Col.3:21.</ref>†<BR /> (AS)",
+      "classe_lexical": "G:V",
+      "referencias_originais": [
+        "Col.3.21."
+      ],
+      "traducao_proposta": "desanimar; perder o ânimo",
+      "sentidos_alternativos": "ficar desalentado",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000128",
+      "idioma": "grego",
+      "forma_original": "ἀθῷος",
+      "transliteracao_original": "athōos",
+      "gloss_original": "innocent",
+      "definicao_original": "<b>ἀθῷος</b> (Rec. wrongly, -ῶος; LS, see word; Mayser, 131), -ον <BR /> (θωή, <b>a penalty</b>), [in LXX chiefly for נקה ni., pi., נָקִי ;] <BR /> __1. <b>unpunished</b> (MM, <i>VGT</i>, see word). <BR /> __2. <b>innocent</b>: <ref='Mat.27.4'>Mat.27:4</ref> (WH, R, mg., δίκαιον) 27:24.<BR /> (AS)",
+      "classe_lexical": "G:A",
+      "referencias_originais": [
+        "Mat.27.4"
+      ],
+      "traducao_proposta": "inocente; não punido",
+      "sentidos_alternativos": "sem culpa",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000129",
+      "idioma": "grego",
+      "forma_original": "αἴγειος",
+      "transliteracao_original": "aigeios",
+      "gloss_original": "goat's",
+      "definicao_original": "<b>αἴγειος</b> (WH, -γιος), -α, -ον (αἶξ, <b>a goat</b>), <BR /> [in LXX for עֵז ;] <BR /><b>of a goat</b>: <ref='Heb.11.37'>Heb.11:37</ref> (MM, <i>VGT</i>, see word).†<BR /> (AS)",
+      "classe_lexical": "G:A",
+      "referencias_originais": [
+        "Heb.11.37"
+      ],
+      "traducao_proposta": "caprino; relativo à cabra",
+      "sentidos_alternativos": "de cabra",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000130",
+      "idioma": "grego",
+      "forma_original": "αἰγιαλός",
+      "transliteracao_original": "aigialos",
+      "gloss_original": "shore",
+      "definicao_original": "<b>αἰγιαλός</b>, -οῦ, ὁ (on the derivation, see Boisacq, see word), <BR /> [in LXX: <ref='Jdg.5.17'>Jdg.5:17</ref> (חוֹף), <ref='Sir.24.14'>Sir.24:14</ref> * ;] <BR /><b>the sea-shore, beach</b> (cf. Field, <i>Notes</i>, 146; DCG, i, 175 f.; MM, <i>VGT</i>, see word): <ref='Mat.13.2,48'>Mat.13:2,48</ref> <ref='Jhn.21.4'>Jhn.21:4</ref>, <ref='Act.21.5; 27.39,40'>Act.21:5 27:39,40</ref>.†<BR /> (AS)",
+      "classe_lexical": "G:N-M",
+      "referencias_originais": [
+        "Jdg.5.17",
+        "Sir.24.14",
+        "Mat.13.2,48",
+        "Jhn.21.4",
+        "Act.21.5; 27.39,40"
+      ],
+      "traducao_proposta": "praia; margem do mar",
+      "sentidos_alternativos": "orla marítima",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000131",
+      "idioma": "grego",
+      "forma_original": "Αἰγύπτιος",
+      "transliteracao_original": "Aiguptios",
+      "gloss_original": "Egyptian",
+      "definicao_original": "<b>Αἰγύπτιος</b>, -α, ον,<BR /> <b>Egyptian</b>: <ref='Act.7.22,24,28; 21.38'>Act.7:22,24,28 21:38</ref>, <ref='Heb.11.29'>Heb.11:29</ref>.†<BR /> (AS)",
+      "classe_lexical": "G:A",
+      "referencias_originais": [
+        "Act.7.22,24,28; 21.38",
+        "Heb.11.29"
+      ],
+      "traducao_proposta": "egípcio",
+      "sentidos_alternativos": "natural do Egito",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000132",
+      "idioma": "grego",
+      "forma_original": "Αἴγυπτος",
+      "transliteracao_original": "Aiguptos",
+      "gloss_original": "Egypt",
+      "definicao_original": "<b>Αἴγυπτος</b>, ου, ἡ, <BR /> <b>Egypt</b>: <ref='Mat.2.13-15,19'>Mat.2:13-15,19</ref>, <ref='Act.2.10; 7.9-39'>Act.2:10 7:9-39</ref>, <ref='Heb.3.16; 11.26,27'>Heb.3:16 11:26,27</ref>; γῆ Αἴ., <ref='Act.7.40; 13.17'>Act.7:40 13:17</ref>, <ref='Heb.8.9'>Heb.8:9</ref>, <ref='Jude.5'>Ju 5</ref> (cf. <ref='Exo.5.12'>Exo.5:12</ref>, al.); ἡ Αἴ., <ref='Act.7.11'>Act.7:11;</ref> figuratively, of Jerusalem as hostile to God, <ref='Rev.11.8.'>Rev.11:8.</ref>†<BR /> (AS)",
+      "classe_lexical": "N:N-F-L",
+      "referencias_originais": [
+        "Mat.2.13-15,19",
+        "Act.2.10; 7.9-39",
+        "Heb.3.16; 11.26,27",
+        "Act.7.40; 13.17",
+        "Heb.8.9",
+        "Jude.5",
+        "Exo.5.12",
+        "Act.7.11",
+        "Rev.11.8."
+      ],
+      "traducao_proposta": "Egito",
+      "sentidos_alternativos": "nome geográfico",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000133",
+      "idioma": "grego",
+      "forma_original": "ἀΐδιος",
+      "transliteracao_original": "aidios",
+      "gloss_original": "eternal",
+      "definicao_original": " <b>ἀΐδιος</b>, -ον <BR /> (ἀεί), [in LXX: <ref='Wis.7.26'>Wis.7:26</ref>, <ref='4Ma.10.15'>4Ma.10:15</ref> * ;] <BR /><b>everlasting</b> (frequently in Inscr.; MM, <i>VGT</i>, see word): <ref='Rom.1.20'>Rom.1:20</ref>, <ref='Jude.6'>Ju 6</ref>.†<BR /> <re><i>SYN.</i>: αἰώνιος, also frequently in Inscr. (Deiss., <i>BS</i>, 363 J. The etymological distinction between the meanings of the two words seems not to be retained in late Greek (see Thayer, see word, αἰώνιος; cf. Cremer, 79, 611).</re> (AS)",
+      "classe_lexical": "G:A",
+      "referencias_originais": [
+        "Wis.7.26",
+        "4Ma.10.15",
+        "Rom.1.20",
+        "Jude.6"
+      ],
+      "traducao_proposta": "eterno; perpétuo",
+      "sentidos_alternativos": "duradouro",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000134",
+      "idioma": "grego",
+      "forma_original": "αἰδώς",
+      "transliteracao_original": "aidōs",
+      "gloss_original": "modesty",
+      "definicao_original": " <b>αἰδώς (-όος)</b>, -οῦς, ἡ, <BR /> [in LXX: <ref='3Ma.1.19; 4.5'>3Ma.1:19 4:5</ref> * ;] <BR /><b>a sense of shame, modesty</b>: <ref='1Ti.2.9'>1Ti.2:9</ref> (for exx., see MM, <i>VGT</i>, see word).†<BR /> <re><i>SYN.</i>: αἰσχύνη (see Thayer, 14; Tr., <i>Syn.</i>, §xix; Cremer, 611 f.; <i>CGT</i> on I Ti, l.with).</re> (AS)",
+      "classe_lexical": "G:N-F",
+      "referencias_originais": [
+        "3Ma.1.19; 4.5",
+        "1Ti.2.9"
+      ],
+      "traducao_proposta": "modéstia; pudor",
+      "sentidos_alternativos": "decoro; senso de vergonha",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000135",
+      "idioma": "grego",
+      "forma_original": "Αἰθίοψ",
+      "transliteracao_original": "Aithiops",
+      "gloss_original": "Ethiopian",
+      "definicao_original": "<b>.*Αἰθίοψ</b>, -οπος, ὁ <BR /> (αἴθω, <b>to burn</b>, ὤψ, <b>face</b>; i.e. <b>swarthy</b>), [in LXX for כּוּשׁ ;] <BR /><b>Ethiopian</b>: <ref='Act.8.27.'>Act.8:27.</ref>†<BR /> (AS)",
+      "classe_lexical": "N:N--LG",
+      "referencias_originais": [
+        "Act.8.27."
+      ],
+      "traducao_proposta": "etíope",
+      "sentidos_alternativos": "natural da Etiópia",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000136",
+      "idioma": "grego",
+      "forma_original": "αἷμα",
+      "transliteracao_original": "ahima",
+      "gloss_original": "blood",
+      "definicao_original": "<b>αἷμα</b>, ατος, τό, <BR /> [in LXX for דָּם ;] <BR /><b>blood.</b> <BR />__1. <b>In the ordinary sense</b>: <ref='Mrk.5.25'>Mrk.5:25</ref>, <ref='Luk.8.43,44; 22.44'>Luk.8:43,44 22:44</ref>, <ref='Jhn.19.34'>Jhn.19:34</ref>, <ref='Act.15.20,29; 21.25'>Act.15:20,29 21:25</ref>, <ref='Rev.8.7,8; 11.6; 16.3,4,6; 19.13'>Rev.8:7,8 11:6 16:3,4,6 19:13</ref>. <BR /> __2. <b>In special senses</b>: <BR />__(a) <b>of generation, origin, kinship </b>(cl.): <ref='Jhn.1.13'>Jhn.1:13</ref> (see MM, <i>VGT</i>, see word); <BR /> __(b) as in OT (AR on <i>Eph</i>, l.with), in the phrase σάρξ καὶ αἷ. (αἷ. κ. σ.), to indicate human nature as opposite to God and created spirits: <ref='Mat.16.17'>Mat.16:17</ref>, <ref='1Co.15.50'>1Co.15:50</ref>, <ref='Gal.1.16'>Gal.1:16</ref>, <ref='Eph.6.12'>Eph.6:12</ref>, <ref='Heb.2.14'>Heb.2:14</ref>; <BR /> __(with) <b>of things in colour resembling blood</b>: <ref='Act.2.19,20'>Act.2:19,20</ref>, <ref='Rev.6.12; 14.18-20'>Rev.6:12 14:18-20</ref>. <BR /> __(d) <b>of bloodshed, a bloody death </b>(cl.): <ref='Mat.23.30,35; 27.4,6,8,24,25'>Mat.23:30,35 27:4,6,8,24,25</ref>, <ref='Luk.11.50,51; 13.1'>Luk.11:50,51 13:1</ref>, <ref='Act.1.19; 5.28; 18.6; 20.26; 22.20'>Act.1:19 5:28 18:6 20:26 22:20</ref>, <ref='Heb.12.4'>Heb.12:4</ref>, <ref='Rev.6.10; 17.6; 18.24; 19.2'>Rev.6:10 17:6 18:24 19:2</ref> ; αἷ. ἐκχέειν (Deiss., <i>LAE</i>, 428; MM, <i>VGT</i>, see word, αἷ.), <ref='Rom.3.15'>Rom.3:15</ref>, <ref='Rev.16.6'>Rev.16:6</ref>; <BR /> __(e) <b>of sacrificial blood, as an expiation</b>: <ref='Heb.9.7,12,13,18-22,25; 10.4; 11.28; 13.11'>Heb.9:7,12,13,18-22,25 10:4 11:28 13:11</ref>; of the blood of Christ, <ref='Mat.26.28'>Mat.26:28</ref>, <ref='Mrk.14.24'>Mrk.14:24</ref>, <ref='Luk.22.20'>Luk.22:20</ref>, <ref='Jhn.6.53,54,56'>Jhn.6:53,54,56</ref>, <ref='Act.20.28'>Act.20:28</ref>, <ref='Rom.3.25; 5.9'>Rom.3:25 5:9</ref>, <ref='1Co.10.16; 11.25,27'>1Co.10:16 11:25,27</ref>, <ref='Eph.1.7; 2.13'>Eph.1:7 2:13</ref>, <ref='Col.1.20'>Col.1:20</ref>, <ref='Heb.9.12,14; 10.19,29; 12.24; 13.20'>Heb.9:12,14 10:19,29 12:24 13:20</ref>, <ref='1Pe.1.2,19'>1Pe.1:2,19</ref>, <ref='1Jn.1.7'>1Jn.1:7</ref> (<ref='1Jn.5.6,8'>cf. 5:6,8</ref>), <ref='Rev.1.5; 5.9; 7.14; 12.11'>Rev.1:5 5:9 7:14 12:11</ref>. (Cremer, 69 f., 612 f.) <BR /> † (AS)",
+      "classe_lexical": "G:N-N",
+      "referencias_originais": [
+        "Mrk.5.25",
+        "Luk.8.43,44; 22.44",
+        "Jhn.19.34",
+        "Act.15.20,29; 21.25",
+        "Rev.8.7,8; 11.6; 16.3,4,6; 19.13",
+        "Jhn.1.13",
+        "Mat.16.17",
+        "1Co.15.50",
+        "Gal.1.16",
+        "Eph.6.12",
+        "Heb.2.14",
+        "Act.2.19,20",
+        "Rev.6.12; 14.18-20",
+        "Mat.23.30,35; 27.4,6,8,24,25",
+        "Luk.11.50,51; 13.1",
+        "Act.1.19; 5.28; 18.6; 20.26; 22.20",
+        "Heb.12.4",
+        "Rev.6.10; 17.6; 18.24; 19.2",
+        "Rom.3.15",
+        "Rev.16.6",
+        "Heb.9.7,12,13,18-22,25; 10.4; 11.28; 13.11",
+        "Mat.26.28",
+        "Mrk.14.24",
+        "Luk.22.20",
+        "Jhn.6.53,54,56",
+        "Act.20.28",
+        "Rom.3.25; 5.9",
+        "1Co.10.16; 11.25,27",
+        "Eph.1.7; 2.13",
+        "Col.1.20",
+        "Heb.9.12,14; 10.19,29; 12.24; 13.20",
+        "1Pe.1.2,19",
+        "1Jn.1.7",
+        "1Jn.5.6,8",
+        "Rev.1.5; 5.9; 7.14; 12.11"
+      ],
+      "traducao_proposta": "sangue",
+      "sentidos_alternativos": "sentido literal",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000137",
+      "idioma": "grego",
+      "forma_original": "αἷμα",
+      "transliteracao_original": "ahima",
+      "gloss_original": "(Field of) Blood",
+      "definicao_original": "<b>αἷμα</b>, ατος, τό, <BR /> [in LXX for דָּם ;] <BR /><b>blood.</b> <BR />__1. <b>In the ordinary sense</b>: <ref='Mrk.5.25'>Mrk.5:25</ref>, <ref='Luk.8.43,44; 22.44'>Luk.8:43,44 22:44</ref>, <ref='Jhn.19.34'>Jhn.19:34</ref>, <ref='Act.15.20,29; 21.25'>Act.15:20,29 21:25</ref>, <ref='Rev.8.7,8; 11.6; 16.3,4,6; 19.13'>Rev.8:7,8 11:6 16:3,4,6 19:13</ref>. <BR /> __2. <b>In special senses</b>: <BR />__(a) <b>of generation, origin, kinship </b>(cl.): <ref='Jhn.1.13'>Jhn.1:13</ref> (see MM, <i>VGT</i>, see word); <BR /> __(b) as in OT (AR on <i>Eph</i>, l.with), in the phrase σάρξ καὶ αἷ. (αἷ. κ. σ.), to indicate human nature as opposite to God and created spirits: <ref='Mat.16.17'>Mat.16:17</ref>, <ref='1Co.15.50'>1Co.15:50</ref>, <ref='Gal.1.16'>Gal.1:16</ref>, <ref='Eph.6.12'>Eph.6:12</ref>, <ref='Heb.2.14'>Heb.2:14</ref>; <BR /> __(with) <b>of things in colour resembling blood</b>: <ref='Act.2.19,20'>Act.2:19,20</ref>, <ref='Rev.6.12; 14.18-20'>Rev.6:12 14:18-20</ref>. <BR /> __(d) <b>of bloodshed, a bloody death </b>(cl.): <ref='Mat.23.30,35; 27.4,6,8,24,25'>Mat.23:30,35 27:4,6,8,24,25</ref>, <ref='Luk.11.50,51; 13.1'>Luk.11:50,51 13:1</ref>, <ref='Act.1.19; 5.28; 18.6; 20.26; 22.20'>Act.1:19 5:28 18:6 20:26 22:20</ref>, <ref='Heb.12.4'>Heb.12:4</ref>, <ref='Rev.6.10; 17.6; 18.24; 19.2'>Rev.6:10 17:6 18:24 19:2</ref> ; αἷ. ἐκχέειν (Deiss., <i>LAE</i>, 428; MM, <i>VGT</i>, see word, αἷ.), <ref='Rom.3.15'>Rom.3:15</ref>, <ref='Rev.16.6'>Rev.16:6</ref>; <BR /> __(e) <b>of sacrificial blood, as an expiation</b>: <ref='Heb.9.7,12,13,18-22,25; 10.4; 11.28; 13.11'>Heb.9:7,12,13,18-22,25 10:4 11:28 13:11</ref>; of the blood of Christ, <ref='Mat.26.28'>Mat.26:28</ref>, <ref='Mrk.14.24'>Mrk.14:24</ref>, <ref='Luk.22.20'>Luk.22:20</ref>, <ref='Jhn.6.53,54,56'>Jhn.6:53,54,56</ref>, <ref='Act.20.28'>Act.20:28</ref>, <ref='Rom.3.25; 5.9'>Rom.3:25 5:9</ref>, <ref='1Co.10.16; 11.25,27'>1Co.10:16 11:25,27</ref>, <ref='Eph.1.7; 2.13'>Eph.1:7 2:13</ref>, <ref='Col.1.20'>Col.1:20</ref>, <ref='Heb.9.12,14; 10.19,29; 12.24; 13.20'>Heb.9:12,14 10:19,29 12:24 13:20</ref>, <ref='1Pe.1.2,19'>1Pe.1:2,19</ref>, <ref='1Jn.1.7'>1Jn.1:7</ref> (<ref='1Jn.5.6,8'>cf. 5:6,8</ref>), <ref='Rev.1.5; 5.9; 7.14; 12.11'>Rev.1:5 5:9 7:14 12:11</ref>. (Cremer, 69 f., 612 f.) <BR /> † (AS)",
+      "classe_lexical": "G:N-N",
+      "referencias_originais": [
+        "Mrk.5.25",
+        "Luk.8.43,44; 22.44",
+        "Jhn.19.34",
+        "Act.15.20,29; 21.25",
+        "Rev.8.7,8; 11.6; 16.3,4,6; 19.13",
+        "Jhn.1.13",
+        "Mat.16.17",
+        "1Co.15.50",
+        "Gal.1.16",
+        "Eph.6.12",
+        "Heb.2.14",
+        "Act.2.19,20",
+        "Rev.6.12; 14.18-20",
+        "Mat.23.30,35; 27.4,6,8,24,25",
+        "Luk.11.50,51; 13.1",
+        "Act.1.19; 5.28; 18.6; 20.26; 22.20",
+        "Heb.12.4",
+        "Rev.6.10; 17.6; 18.24; 19.2",
+        "Rom.3.15",
+        "Rev.16.6",
+        "Heb.9.7,12,13,18-22,25; 10.4; 11.28; 13.11",
+        "Mat.26.28",
+        "Mrk.14.24",
+        "Luk.22.20",
+        "Jhn.6.53,54,56",
+        "Act.20.28",
+        "Rom.3.25; 5.9",
+        "1Co.10.16; 11.25,27",
+        "Eph.1.7; 2.13",
+        "Col.1.20",
+        "Heb.9.12,14; 10.19,29; 12.24; 13.20",
+        "1Pe.1.2,19",
+        "1Jn.1.7",
+        "1Jn.5.6,8",
+        "Rev.1.5; 5.9; 7.14; 12.11"
+      ],
+      "traducao_proposta": "Campo de Sangue",
+      "sentidos_alternativos": "designação própria",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000138",
+      "idioma": "grego",
+      "forma_original": "αἱματεκχυσία",
+      "transliteracao_original": "ahimatekchusia",
+      "gloss_original": "bloodshed",
+      "definicao_original": " <b>αἱματεκχυσία</b>, -ας, ἡ <BR /> (αἷμα, ἐκ, χέω), <BR /><b>shedding of blood</b> (Eccl.; Cremer, 71): <ref='Heb.9.22.'>Heb.9:22.</ref>†<BR /> (AS)",
+      "classe_lexical": "G:N-F",
+      "referencias_originais": [
+        "Heb.9.22."
+      ],
+      "traducao_proposta": "derramamento de sangue",
+      "sentidos_alternativos": "efusão de sangue",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000139",
+      "idioma": "grego",
+      "forma_original": "αἱμορροέω",
+      "transliteracao_original": "ahimorroeō",
+      "gloss_original": "to bleed",
+      "definicao_original": "<b>αἱμορροέω</b>, <BR /> (αἷμα, ῥέω), [in LXX: <ref='Lev.15.33'>Lev.15:33</ref> (דָּוֶה) * ;] <BR /><b>to lose blood, suffer from a flow of blood</b> (Hipp.): <ref='Mat.9.20.'>Mat.9:20.</ref>†<BR /> (AS)",
+      "classe_lexical": "G:V",
+      "referencias_originais": [
+        "Lev.15.33",
+        "Mat.9.20."
+      ],
+      "traducao_proposta": "sangrar; perder sangue",
+      "sentidos_alternativos": "sofrer hemorragia",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000140",
+      "idioma": "grego",
+      "forma_original": "Αἰνέας",
+      "transliteracao_original": "Aineas",
+      "gloss_original": "Aeneas",
+      "definicao_original": "<b>Αἰνέας</b>, -οῦ, ὁ, <BR /> <b>Æneas</b>: <ref='Act.9.33,34'>Act.9:33,34</ref>.†<BR /> (AS)",
+      "classe_lexical": "N:N-M-P",
+      "referencias_originais": [
+        "Act.9.33,34"
+      ],
+      "traducao_proposta": "Eneias",
+      "sentidos_alternativos": "nome próprio",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000141",
+      "idioma": "grego",
+      "forma_original": "αἴνεσις",
+      "transliteracao_original": "ainesis",
+      "gloss_original": "praise",
+      "definicao_original": " <b>αἴνεσις</b>, -εως, ἡ <BR /> (αἰνέω), [in LXX chiefly for תּוֹדָה, תְּהִלָּה ;] <BR /><b>praise</b> (Eccl.): θυσία αἰνέσεως (<ref='Lev.7.12'>Lev.7:12</ref>, זֶבַח תּוֹדָה), <ref='Heb.13.15.'>Heb.13:15.</ref>†<BR /> (AS)",
+      "classe_lexical": "G:N-F",
+      "referencias_originais": [
+        "Lev.7.12",
+        "Heb.13.15."
+      ],
+      "traducao_proposta": "louvor",
+      "sentidos_alternativos": "ato de louvar",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000142",
+      "idioma": "grego",
+      "forma_original": "αἰνέω",
+      "transliteracao_original": "aineō",
+      "gloss_original": "to praise",
+      "definicao_original": "<b>αἰνέω</b>, -ῶ (αἶνος), poët., Ion. and late prose (MM, <i>VGT</i>, see word) for cl. ἐπαινέω, <BR /> [in LXX chiefly for הלל, ידה ;] <BR /><b>to praise</b>: with accusative, τ. θεόν, <ref='Luk.2.13,20; 19.37; 24.53'>Luk.2:13,20 19:37 24:53</ref>, <ref='Act.2.47; 3.8,9'>Act.2:47 3:8,9</ref>, <ref='Rom.15.11'>Rom.15:11</ref>; with dative, τ. Θεῷ (<ref='Jer.20.13'>Jer.20:13</ref>, al. for הִלֵּל לְ; see Field, <i>Notes</i>, 245), <ref='Rev.19.5.'>Rev.19:5.</ref>† <BR /> <re><i>SYN.</i>: ἐξομολογέω, εὐλογέω, εὐχαριστέω, μακαρίζω (see <i>DCG</i>, i, 211).</re> (AS)",
+      "classe_lexical": "G:V",
+      "referencias_originais": [
+        "Luk.2.13,20; 19.37; 24.53",
+        "Act.2.47; 3.8,9",
+        "Rom.15.11",
+        "Jer.20.13",
+        "Rev.19.5."
+      ],
+      "traducao_proposta": "louvar; exaltar",
+      "sentidos_alternativos": "render louvor",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000143",
+      "idioma": "grego",
+      "forma_original": "αἴνιγμα",
+      "transliteracao_original": "ainigma",
+      "gloss_original": "obscure thing",
+      "definicao_original": "<b>αἴνιγμα</b>, -ατος, τό <BR /> (αἰνίσσομαι, <b>to speak in riddles</b>; αἰνός = δεινός, <b>dread, strange</b>), [in LXX for חִידָה, <ref='Num.12.8'>Num.12:8</ref> and always exc. <ref='Deu.28.37'>Deu.28:37</ref> (שַׁמָּה) ;] <BR /><b>a dark saying, riddle</b>: <ref='1Co.13.12'>1Co.13:12</ref> (cf. Nu, l.with).† <BR /> (AS)",
+      "classe_lexical": "G:N-N",
+      "referencias_originais": [
+        "Num.12.8",
+        "Deu.28.37",
+        "1Co.13.12"
+      ],
+      "traducao_proposta": "enigma; declaração obscura",
+      "sentidos_alternativos": "adivinhação",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000144",
+      "idioma": "grego",
+      "forma_original": "αἶνος",
+      "transliteracao_original": "ainos",
+      "gloss_original": "praise",
+      "definicao_original": "<b>αἶνος</b>, ου, ὁ, <BR /> [in LXX for הלל pi, עֹז ;] <BR />poët, and Ion., <BR />__1. = μῦθος, <b>a tale</b> (Horn., al.). <BR /> __2. = Att. ἔπαινος, <b>praise</b> (Horn., al.): <ref='Mat.21.16'>Mat.21:16</ref> (LXX), <ref='Luk.18.43.'>Luk.18:43.</ref> <BR /> __3. In π., <b>a decree</b> (MM, <i>VGT</i>, see word).<BR /> † (AS)",
+      "classe_lexical": "G:N-M",
+      "referencias_originais": [
+        "Mat.21.16",
+        "Luk.18.43."
+      ],
+      "traducao_proposta": "louvor",
+      "sentidos_alternativos": "cântico ou expressão de louvor",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000145",
+      "idioma": "grego",
+      "forma_original": "Αἰνών",
+      "transliteracao_original": "Ainōn",
+      "gloss_original": "Aenon",
+      "definicao_original": "<b>Αἰνών</b>, ἡ, indecl. (cf. Heb.עַיִן, <b>a spring</b>), <BR /> <b>Aenon</b>: <ref='Jhn.3.23.'>Jhn.3:23.</ref>†<BR /> (AS)",
+      "classe_lexical": "N:N--L",
+      "referencias_originais": [
+        "Jhn.3.23."
+      ],
+      "traducao_proposta": "Enom",
+      "sentidos_alternativos": "nome próprio de localidade",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000146",
+      "idioma": "grego",
+      "forma_original": "αἱρέω",
+      "transliteracao_original": "ahireō",
+      "gloss_original": "to choose",
+      "definicao_original": "<b>αἱρέω</b>, <BR /> [in LXX for אמר hi., בּחר, etc. ;] <BR /><b>to take</b>; Mid., -ομαι (M, <i>Pr</i>., 158 f.; MM, <i>VGT</i>, see word), <b>to choose</b>: <ref='Php.1.22'>Php.1:22</ref>, <ref='2Th.2.13'>2Th.2:13</ref>, <ref='Heb.11.25'>Heb.11:25</ref>. (Cf. ἀν-, ἀφ-, δι-, ἐξ-, καθ-, περι-, προ-αιρέω.) †<BR /> (AS)",
+      "classe_lexical": "G:V",
+      "referencias_originais": [
+        "Php.1.22",
+        "2Th.2.13",
+        "Heb.11.25"
+      ],
+      "traducao_proposta": "escolher; tomar",
+      "sentidos_alternativos": "preferir; selecionar",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000147",
+      "idioma": "grego",
+      "forma_original": "αἵρεσις",
+      "transliteracao_original": "ahiresis",
+      "gloss_original": "sect",
+      "definicao_original": "<b>αἵρεσις</b>, -εως, ἡ <BR /> (αἱρέω, -ομαι), [in LXX for נְדָבָה,] <BR /> __1. <b>capture</b>. <BR /> __2. <b>choosing, choice</b> (see MM, <i>VGT</i>, see word). <BR /> __3. <b>that which is chosen</b>, hence, <b>opinion</b>; esp. <b>a peculiar opinion, heresy</b>: <ref='1Co.11.19'>1Co.11:19</ref>, <ref='Gal.5.20'>Gal.5:20</ref>, <ref='2Pe.2.1'>2Pe.2:1</ref> R, txt. <BR /> __4. In late writers (MM, <i>VGT</i>), of a set of persons professing particular principles or opinions, <b>a school, sect, party, faction</b>: <ref='Act.5.17; 15.5; 24.5,14; 26.5; 28.22'>Act.5:17 15:5 24:5,14 26:5 28:22</ref>, I Co, Ga, II Pe, l.with, R, mg. (Cremer, 614).<BR /> † (AS)",
+      "classe_lexical": "G:N-F",
+      "referencias_originais": [
+        "1Co.11.19",
+        "Gal.5.20",
+        "2Pe.2.1",
+        "Act.5.17; 15.5; 24.5,14; 26.5; 28.22"
+      ],
+      "traducao_proposta": "seita; facção; corrente de pensamento",
+      "sentidos_alternativos": "escolha; opinião; grupo",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000148",
+      "idioma": "grego",
+      "forma_original": "αἱρετίζω",
+      "transliteracao_original": "ahiretizō",
+      "gloss_original": "to choose",
+      "definicao_original": "<b>αἱρετίζω</b>, <BR /> [in LXX chiefly for בּחר (see Cremer, 615) ;] = αἱρέομαι (Hipp., Inscr.), <BR /><b>to choose</b>: <ref='Mat.12.18'>Mat.12:18</ref> (LXX, ἀντιλήμψομαι).† <BR /> (AS)",
+      "classe_lexical": "G:V",
+      "referencias_originais": [
+        "Mat.12.18"
+      ],
+      "traducao_proposta": "escolher; selecionar",
+      "sentidos_alternativos": "tomar para si",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000149",
+      "idioma": "grego",
+      "forma_original": "αἱρετικός",
+      "transliteracao_original": "ahiretikos",
+      "gloss_original": "schismatic",
+      "definicao_original": " <b>αἱρετικός</b>, -ή, όν <BR /> (αἱρέομαι), <BR /> __1. <b>capable of choosing</b> (Plat.). <BR /> __2. <b>causing division, heretical, factious</b> (Cremer, 614): as subst., <ref='Tit.3.10.'>Tit.3:10.</ref><BR /> † (AS)",
+      "classe_lexical": "G:A",
+      "referencias_originais": [
+        "Tit.3.10."
+      ],
+      "traducao_proposta": "faccioso; sectário",
+      "sentidos_alternativos": "causador de divisão",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000150",
+      "idioma": "grego",
+      "forma_original": "αἴρω",
+      "transliteracao_original": "airō",
+      "gloss_original": "to take up",
+      "definicao_original": " <b>αἴρω</b>, <BR /> [in LXX chiefly for נשׂא, also for לקח, etc. ;] <BR /> __1. <b>to raise, take up, lift or draw up</b>: <ref='Jhn.8.59; 11.41'>Jhn.8:59 11:41</ref>, <ref='Act.27.17'>Act.27:17</ref>, al. <BR /> __2. <b>to bear, carry</b>: <ref='Mat.4.6; 16.24'>Mat.4:6 16:24</ref>, al. <BR /> __3. <b>to bear or take away, carry off, remove</b>: <ref='Mat.21.21'>Mat.21:21</ref>, <ref='Jhn.19.31'>Jhn.19:31</ref>, <ref='1Co.5.12; 6.15'>1Co.5:12 6:15</ref> (see Lft., <i>Notes</i>, 216), al.; of the taking away sin by Christ, <ref='Jhn.1.29'>Jhn.1:29</ref>, <ref='1Jn.3.5'>1Jn.3:5</ref>. (Cf. ἀπ᾽, ἐξ-, ἐπ-, μετ-, συν-, ὑπερ-αίρω). For exx. from π., see MM, <i>VGT</i>, see word) <BR /> (AS)",
+      "classe_lexical": "G:V",
+      "referencias_originais": [
+        "Jhn.8.59; 11.41",
+        "Act.27.17",
+        "Mat.4.6; 16.24",
+        "Mat.21.21",
+        "Jhn.19.31",
+        "1Co.5.12; 6.15",
+        "Jhn.1.29",
+        "1Jn.3.5"
+      ],
+      "traducao_proposta": "levantar; carregar; retirar",
+      "sentidos_alternativos": "erguer; remover",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000151",
+      "idioma": "grego",
+      "forma_original": "αἰσθάνομαι",
+      "transliteracao_original": "aisthanomai",
+      "gloss_original": "to perceive",
+      "definicao_original": "<b>αἰσθάνομαι</b>, <BR /> [in LXX for בּין, חפז, ידע ;] <BR /><b>to perceive</b>: withaccusative of thing(s) (Bl., §36, 5; MM, <i>VGT</i>, see word), <ref='Luk.9.45'>Luk.9:45</ref> (Cremer, 619 f.).†<BR /> (AS)",
+      "classe_lexical": "G:V",
+      "referencias_originais": [
+        "Luk.9.45"
+      ],
+      "traducao_proposta": "perceber; compreender",
+      "sentidos_alternativos": "discernir",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000152",
+      "idioma": "grego",
+      "forma_original": "αἴσθησις",
+      "transliteracao_original": "aisthēsis",
+      "gloss_original": "insight",
+      "definicao_original": "<b>αἴσθησις</b>, -εως, ἡ <BR /> (αἰσθάνομαι), [in LXX chiefly for דַּעַת ;] <BR /><b>perception</b> (MM, <i>VGT</i>, see word): <ref='Php.1.9.'>Php.1:9.</ref>†<BR /> <re><i>SYN.</i>: ἐπίγνωσις, which see (cf. Cremer, 620).</re> (AS)",
+      "classe_lexical": "G:N-F",
+      "referencias_originais": [
+        "Php.1.9."
+      ],
+      "traducao_proposta": "percepção; discernimento",
+      "sentidos_alternativos": "compreensão",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000153",
+      "idioma": "grego",
+      "forma_original": "αἰσθητήριον",
+      "transliteracao_original": "aisthētērion",
+      "gloss_original": "sense",
+      "definicao_original": "<b>αἰσθητήριον</b>, -ου, τό <BR /> (αἰσθάνομαι), [in LXX: <ref='Jer.4.19'>Jer.4:19</ref> (קִיר), <ref='4Ma.2.22'>4Ma.2:22</ref> * ;] <BR /><b>sense, organ of perception</b>: <ref='Heb.5.14'>Heb.5:14</ref> (MM, <i>VGT</i>, see word).†<BR /> (AS)",
+      "classe_lexical": "G:N-N",
+      "referencias_originais": [
+        "Jer.4.19",
+        "4Ma.2.22",
+        "Heb.5.14"
+      ],
+      "traducao_proposta": "sentido; faculdade de percepção",
+      "sentidos_alternativos": "órgão sensorial",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000154",
+      "idioma": "grego",
+      "forma_original": "αἰσχροκερδής",
+      "transliteracao_original": "aischrokerdēs",
+      "gloss_original": "greedy",
+      "definicao_original": " <b>αἰσχροκερδής</b>, -ες <BR /> (αἰσχρός, κέρδος), <BR /><b>greedy of base gains</b>: <ref='1Ti.3.3'>1Ti.3:3</ref>,8 <note>Abbot-Smith omits <ref='1Ti.3.3'>1Ti.3:3</ref></note>, <ref='Tit.1.7.'>Tit.1:7.</ref>†<BR /> (AS)",
+      "classe_lexical": "G:A",
+      "referencias_originais": [
+        "1Ti.3.3",
+        "1Ti.3.3",
+        "Tit.1.7."
+      ],
+      "traducao_proposta": "ganancioso por lucro desonesto",
+      "sentidos_alternativos": "ávido por ganho ilícito",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    },
+    {
+      "id_registro": "TBESG-000155",
+      "idioma": "grego",
+      "forma_original": "αἰσχροκερδῶς",
+      "transliteracao_original": "aischrokerdōs",
+      "gloss_original": "greedily",
+      "definicao_original": " <b>αἰσχροκερδῶς</b>, <i>adv.</i>, <BR /> <b>from eagerness for base gain</b>: <ref='1Pe.5.2'>1Pe.5:2</ref> (here only).†<BR /> (AS)",
+      "classe_lexical": "G:ADV",
+      "referencias_originais": [
+        "1Pe.5.2"
+      ],
+      "traducao_proposta": "de modo ganancioso; por ganância",
+      "sentidos_alternativos": "com desejo de lucro desonesto",
+      "fonte": "TBESG — entrada identificada como AS",
+      "status": "revisao_pendente"
+    }
+  ]
+}

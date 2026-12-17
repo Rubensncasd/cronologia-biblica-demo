@@ -1,0 +1,74 @@
+{
+ "versao": "1.0",
+ "idioma": "grego",
+ "lote": "024",
+ "observacao": "Propostas de tradução em português brasileiro. Todas pendentes de revisão humana.",
+ "total_registros": 5,
+ "registros": [
+  {
+   "id_registro": "TBESG-011031",
+   "idioma": "grego",
+   "forma_original": "θ, Θαυ",
+   "transliteracao_original": "taw",
+   "gloss_original": "Taw",
+   "definicao_original": "Taw, the last letter of the Hebrew alphabet; used in LXX for acrostic Psalms such as Psa.119 ",
+   "classe_lexical": "G:N-LI",
+   "referencias_originais": [],
+   "traducao_proposta": "Tau",
+   "fonte": "TBESG — propostas editoriais a partir do gloss",
+   "status": "revisao_pendente"
+  },
+  {
+   "id_registro": "TBESG-011032",
+   "idioma": "grego",
+   "forma_original": "Κεζιβ",
+   "transliteracao_original": "Kezib",
+   "gloss_original": "Kezib",
+   "definicao_original": "Kezib, occurring at LXX in Jos.15.44 ",
+   "classe_lexical": "G:N-PRI",
+   "referencias_originais": [],
+   "traducao_proposta": "Quezibe",
+   "fonte": "TBESG — propostas editoriais a partir do gloss",
+   "status": "revisao_pendente"
+  },
+  {
+   "id_registro": "TBESG-011033",
+   "idioma": "grego",
+   "forma_original": "Αλιμαζονεῖς",
+   "transliteracao_original": "Alimazoneis",
+   "gloss_original": "Alimazonians",
+   "definicao_original": "Alimazonians, occurring at LXX in 2Ch.22.1 ",
+   "classe_lexical": "G:N-PRI",
+   "referencias_originais": [],
+   "traducao_proposta": "alimazônios",
+   "fonte": "TBESG — propostas editoriais a partir do gloss",
+   "status": "revisao_pendente"
+  },
+  {
+   "id_registro": "TBESG-011034",
+   "idioma": "grego",
+   "forma_original": "Βοσορρας",
+   "transliteracao_original": "Bosorras",
+   "gloss_original": "Bosorrha",
+   "definicao_original": "Bosorrha, woman occurring at LXX in 2Ch.22.1 ",
+   "classe_lexical": "G:N-PRI",
+   "referencias_originais": [],
+   "traducao_proposta": "Bosorra",
+   "fonte": "TBESG — propostas editoriais a partir do gloss",
+   "status": "revisao_pendente"
+  },
+  {
+   "id_registro": "TBESG-011035",
+   "idioma": "grego",
+   "forma_original": "Ηνια",
+   "transliteracao_original": "Henia",
+   "gloss_original": "Heneia",
+   "definicao_original": "Heneia, man occurring at LXX in 1Ch.25.9 ",
+   "classe_lexical": "G:N-PRI",
+   "referencias_originais": [],
+   "traducao_proposta": "Heneia",
+   "fonte": "TBESG — propostas editoriais a partir do gloss",
+   "status": "revisao_pendente"
+  }
+ ]
+}

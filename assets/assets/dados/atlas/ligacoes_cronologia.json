@@ -1,0 +1,984 @@
+[
+ {
+  "id_localidade": "gosen",
+  "nome": "Região de Gósen",
+  "eventos": [
+   {
+    "ordem": 6,
+    "titulo": "José no Egito",
+    "referencias_compartilhadas": [
+     "Gênesis 47:5-6"
+    ],
+    "descricao": "José instala a família em Gósen."
+   },
+   {
+    "ordem": 7,
+    "titulo": "Libertação de Israel do Egito",
+    "referencias_compartilhadas": [
+     "Êxodo 8:22"
+    ],
+    "descricao": "Gósen é poupada da praga das moscas; parte da sequência da libertação."
+   }
+  ]
+ },
+ {
+  "id_localidade": "ramesses",
+  "nome": "Ramessés",
+  "eventos": [
+   {
+    "ordem": 7,
+    "titulo": "Libertação de Israel do Egito",
+    "referencias_compartilhadas": [
+     "Êxodo 12:37"
+    ],
+    "descricao": "Ponto de partida da saída do Egito."
+   }
+  ]
+ },
+ {
+  "id_localidade": "sucote",
+  "nome": "Sucote",
+  "eventos": [
+   {
+    "ordem": 7,
+    "titulo": "Libertação de Israel do Egito",
+    "referencias_compartilhadas": [
+     "Êxodo 12:37",
+     "Êxodo 13:20"
+    ],
+    "descricao": "Primeira etapa da saída do Egito."
+   }
+  ]
+ },
+ {
+  "id_localidade": "deserto-de-sim",
+  "nome": "Deserto de Sim",
+  "eventos": [
+   {
+    "ordem": 7,
+    "titulo": "Libertação de Israel do Egito",
+    "referencias_compartilhadas": [
+     "Êxodo 16:1"
+    ],
+    "descricao": "Episódio do maná, na jornada da libertação."
+   }
+  ]
+ },
+ {
+  "id_localidade": "sinai",
+  "nome": "Região do Sinai",
+  "eventos": [
+   {
+    "ordem": 7,
+    "titulo": "Libertação de Israel do Egito",
+    "referencias_compartilhadas": [
+     "Êxodo 19:1-2",
+     "Êxodo 20:1-17"
+    ],
+    "descricao": "Chegada ao Sinai e entrega da Lei; parte central da jornada da libertação/aliança."
+   }
+  ]
+ },
+ {
+  "id_localidade": "cades-barneia",
+  "nome": "Cades-Barneia",
+  "eventos": [
+   {
+    "ordem": 8,
+    "titulo": "Conquista e estabelecimento de Israel em Canaã",
+    "referencias_compartilhadas": [
+     "Números 13:26"
+    ],
+    "descricao": "Espias enviados de Cades-Barneia; preparação direta da conquista."
+   }
+  ]
+ },
+ {
+  "id_localidade": "planicies-de-moabe",
+  "nome": "Planícies de Moabe",
+  "eventos": [
+   {
+    "ordem": 8,
+    "titulo": "Conquista e estabelecimento de Israel em Canaã",
+    "referencias_compartilhadas": [
+     "Deuteronômio 34:1-5"
+    ],
+    "descricao": "Morte de Moisés nas planícies, às vésperas da entrada em Canaã."
+   }
+  ]
+ },
+ {
+  "id_localidade": "rio-jordao",
+  "nome": "Rio Jordão — região de travessia",
+  "eventos": [
+   {
+    "ordem": 8,
+    "titulo": "Conquista e estabelecimento de Israel em Canaã",
+    "referencias_compartilhadas": [
+     "Josué 3:1-17",
+     "Josué 4:1-24"
+    ],
+    "descricao": "Travessia do Jordão, entrada em Canaã."
+   }
+  ]
+ },
+ {
+  "id_localidade": "siquem",
+  "nome": "Siquém",
+  "eventos": [
+   {
+    "ordem": 5,
+    "titulo": "O chamado de Abraão",
+    "referencias_compartilhadas": [
+     "Gênesis 12:6-7"
+    ],
+    "descricao": "Abraão chega a Siquém e ergue altar; primeiro marco da jornada do chamado."
+   },
+   {
+    "ordem": 8,
+    "titulo": "Conquista e estabelecimento de Israel em Canaã",
+    "referencias_compartilhadas": [
+     "Josué 24:1-25"
+    ],
+    "descricao": "Renovação da aliança em Siquém, no fim da conquista."
+   }
+  ]
+ },
+ {
+  "id_localidade": "betel",
+  "nome": "Betel",
+  "eventos": [
+   {
+    "ordem": 5,
+    "titulo": "O chamado de Abraão",
+    "referencias_compartilhadas": [
+     "Gênesis 12:8",
+     "Gênesis 28:10-22"
+    ],
+    "descricao": "Abraão acampa junto a Betel; Jacó sonha com a escada em Betel."
+   }
+  ]
+ },
+ {
+  "id_localidade": "ai",
+  "nome": "Ai",
+  "eventos": [
+   {
+    "ordem": 8,
+    "titulo": "Conquista e estabelecimento de Israel em Canaã",
+    "referencias_compartilhadas": [
+     "Josué 7:1-5",
+     "Josué 8:1-29"
+    ],
+    "descricao": "Derrota e depois tomada de Ai, episódio central da conquista."
+   }
+  ]
+ },
+ {
+  "id_localidade": "gerar",
+  "nome": "Gerar",
+  "eventos": [
+   {
+    "ordem": 5,
+    "titulo": "O chamado de Abraão",
+    "referencias_compartilhadas": [
+     "Gênesis 20:1-2",
+     "Gênesis 26:1-6"
+    ],
+    "descricao": "Abraão e depois Isaque peregrinam em Gerar, dentro do ciclo patriarcal do chamado."
+   }
+  ]
+ },
+ {
+  "id_localidade": "moria",
+  "nome": "Moriá",
+  "eventos": [
+   {
+    "ordem": 5,
+    "titulo": "O chamado de Abraão",
+    "referencias_compartilhadas": [
+     "Gênesis 22:1-14"
+    ],
+    "descricao": "Sacrifício de Isaque no monte Moriá."
+   },
+   {
+    "ordem": 10,
+    "titulo": "A monarquia unida de Israel: Samuel, Saul, Davi e Salomão",
+    "referencias_compartilhadas": [
+     "2 Crônicas 3:1"
+    ],
+    "descricao": "Salomão edifica o templo no monte Moriá."
+   }
+  ]
+ },
+ {
+  "id_localidade": "betania",
+  "nome": "Betânia",
+  "eventos": [
+   {
+    "ordem": 23,
+    "titulo": "O ministério, o sacrifício, a ressurreição e a ascensão de Jesus Cristo",
+    "referencias_compartilhadas": [
+     "Mateus 21:17",
+     "João 11:1-44",
+     "Lucas 24:50-51"
+    ],
+    "descricao": "Jesus se hospeda em Betânia, ressuscita Lázaro e ascende nas proximidades."
+   }
+  ]
+ },
+ {
+  "id_localidade": "mar-da-galileia",
+  "nome": "Mar da Galileia",
+  "eventos": [
+   {
+    "ordem": 23,
+    "titulo": "O ministério, o sacrifício, a ressurreição e a ascensão de Jesus Cristo",
+    "referencias_compartilhadas": [
+     "Mateus 4:18-22",
+     "Marcos 4:35-41",
+     "João 6:1-21",
+     "Lucas 5:1-11"
+    ],
+    "descricao": "Chamado dos discípulos, tempestade acalmada e multiplicação dos pães, no ministério de Jesus."
+   }
+  ]
+ },
+ {
+  "id_localidade": "cesareia-de-filipe",
+  "nome": "Cesareia de Filipe",
+  "eventos": [
+   {
+    "ordem": 23,
+    "titulo": "O ministério, o sacrifício, a ressurreição e a ascensão de Jesus Cristo",
+    "referencias_compartilhadas": [
+     "Mateus 16:13-20",
+     "Marcos 8:27-30"
+    ],
+    "descricao": "Confissão de Pedro em Cesareia de Filipe."
+   }
+  ]
+ },
+ {
+  "id_localidade": "antioquia",
+  "nome": "Antioquia",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 11:19-26",
+     "Atos 13:1-3",
+     "Atos 15:22-35"
+    ],
+    "descricao": "Base missionária: envio de Paulo e Barnabé e o concílio de Jerusalém relatado a Antioquia."
+   }
+  ]
+ },
+ {
+  "id_localidade": "tarso",
+  "nome": "Tarso",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 9:11",
+     "Atos 9:30",
+     "Atos 11:25-26"
+    ],
+    "descricao": "Cidade natal de Paulo; Barnabé o busca em Tarso para a missão."
+   }
+  ]
+ },
+ {
+  "id_localidade": "salamina",
+  "nome": "Salamina",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 13:5"
+    ],
+    "descricao": "Primeira viagem missionária: Paulo e Barnabé pregam em Salamina.",
+    "confirmacao": "Confirmado no PC em 09/12/2026: o evento 25 lista Atos 13–14, Atos 16–18 e Atos 19–20 em suas referências."
+   }
+  ]
+ },
+ {
+  "id_localidade": "pafos",
+  "nome": "Pafos",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 13:6-12"
+    ],
+    "descricao": "Primeira viagem missionária: Paulo diante de Sérgio Paulo em Pafos.",
+    "confirmacao": "Confirmado no PC em 09/12/2026: o evento 25 lista Atos 13–14, Atos 16–18 e Atos 19–20 em suas referências."
+   }
+  ]
+ },
+ {
+  "id_localidade": "listra",
+  "nome": "Listra",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 14:6-20",
+     "Atos 16:1-3"
+    ],
+    "descricao": "Primeira viagem: Paulo apedrejado em Listra; segunda viagem: Timóteo se junta a Paulo ali.",
+    "confirmacao": "Confirmado no PC em 09/12/2026: o evento 25 lista Atos 13–14, Atos 16–18 e Atos 19–20 em suas referências."
+   }
+  ]
+ },
+ {
+  "id_localidade": "derbe",
+  "nome": "Derbe",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 14:6",
+     "Atos 14:20-21",
+     "Atos 16:1"
+    ],
+    "descricao": "Primeira viagem: Paulo e Barnabé fogem para Derbe e fazem discípulos; segunda viagem: passagem com Timóteo.",
+    "confirmacao": "Confirmado no PC em 09/12/2026: o evento 25 lista Atos 13–14, Atos 16–18 e Atos 19–20 em suas referências."
+   }
+  ]
+ },
+ {
+  "id_localidade": "iconio",
+  "nome": "Icônio",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 13:51",
+     "Atos 14:1-6",
+     "Atos 16:2"
+    ],
+    "descricao": "Primeira viagem: Paulo e Barnabé pregam em Icônio; Timóteo é bem recomendado ali.",
+    "confirmacao": "Confirmado no PC em 09/12/2026: o evento 25 lista Atos 13–14, Atos 16–18 e Atos 19–20 em suas referências."
+   }
+  ]
+ },
+ {
+  "id_localidade": "efeso",
+  "nome": "Éfeso",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 18:19-21",
+     "Atos 19:1-41"
+    ],
+    "descricao": "Longa estadia de Paulo em Éfeso, centro da expansão missionária na Ásia.",
+    "confirmacao": "Confirmado no PC em 09/12/2026: o evento 25 lista Atos 13–14, Atos 16–18 e Atos 19–20 em suas referências."
+   }
+  ]
+ },
+ {
+  "id_localidade": "filipos",
+  "nome": "Filipos",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 16:11-40",
+     "Filipenses 1:1"
+    ],
+    "descricao": "Paulo em Filipos: conversão de Lídia, prisão e libertação."
+   }
+  ]
+ },
+ {
+  "id_localidade": "tessalonica",
+  "nome": "Tessalônica",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 17:1-9",
+     "1 Tessalonicenses 1:1"
+    ],
+    "descricao": "Paulo prega em Tessalônica na segunda viagem missionária."
+   }
+  ]
+ },
+ {
+  "id_localidade": "corinto",
+  "nome": "Corinto",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 18:1-18"
+    ],
+    "descricao": "Paulo fica 18 meses em Corinto, centro da expansão missionária.",
+    "confirmacao": "Confirmado no PC em 09/12/2026: o evento 25 lista Atos 13–14, Atos 16–18 e Atos 19–20 em suas referências."
+   }
+  ]
+ },
+ {
+  "id_localidade": "atenas",
+  "nome": "Atenas",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 17:15-34"
+    ],
+    "descricao": "Discurso de Paulo no Areópago, em Atenas.",
+    "confirmacao": "Confirmado no PC em 09/12/2026: o evento 25 lista Atos 13–14, Atos 16–18 e Atos 19–20 em suas referências."
+   }
+  ]
+ },
+ {
+  "id_localidade": "cesareia-maritima",
+  "nome": "Cesareia Marítima",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 10:1-48"
+    ],
+    "descricao": "Cornélio em Cesareia: abertura da missão aos gentios."
+   }
+  ]
+ },
+ {
+  "id_localidade": "jope",
+  "nome": "Jope",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 9:36-43",
+     "Atos 10:5-8"
+    ],
+    "descricao": "Pedro em Jope: ressurreição de Dorcas e a visão que prepara a missão a Cornélio."
+   }
+  ]
+ },
+ {
+  "id_localidade": "roma",
+  "nome": "Roma",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 28:14-31",
+     "Romanos 1:7",
+     "Romanos 15:22-24"
+    ],
+    "descricao": "Paulo chega a Roma e prega ali; destino final da expansão missionária em Atos."
+   }
+  ]
+ },
+ {
+  "id_localidade": "ninive",
+  "nome": "Nínive",
+  "eventos": [
+   {
+    "ordem": 11,
+    "titulo": "Os reinos de Israel e Judá: divisão, reis e profetas",
+    "referencias_compartilhadas": [
+     "Jonas 1:2",
+     "Naum 1:1",
+     "2 Reis 19:36"
+    ],
+    "descricao": "Nínive como capital assíria no período dos reinos: Jonas é enviado a ela e Senaqueribe volta para ela."
+   },
+   {
+    "ordem": 13,
+    "titulo": "A campanha de Senaqueribe contra Judá e o livramento de Jerusalém",
+    "referencias_compartilhadas": [
+     "2 Reis 19:36"
+    ],
+    "descricao": "Senaqueribe volta a Nínive após a campanha contra Judá."
+   },
+   {
+    "ordem": 14,
+    "titulo": "A queda de Nínive e o colapso do Império Neoassírio",
+    "referencias_compartilhadas": [
+     "Naum 1:1",
+     "Jonas 3:1-10"
+    ],
+    "descricao": "Profecia de Naum contra Nínive e sua queda; pregação de Jonas à cidade."
+   }
+  ]
+ },
+ {
+  "id_localidade": "susa",
+  "nome": "Susa",
+  "eventos": [
+   {
+    "ordem": 17,
+    "titulo": "O retorno do exílio e a restauração de Jerusalém",
+    "referencias_compartilhadas": [
+     "Ester 1:2",
+     "Neemias 1:1"
+    ],
+    "descricao": "Susa é a capital persa onde Ester reina e de onde Neemias parte para restaurar Jerusalém."
+   }
+  ]
+ },
+ {
+  "id_localidade": "ecbatana",
+  "nome": "Ecbatana",
+  "eventos": [
+   {
+    "ordem": 17,
+    "titulo": "O retorno do exílio e a restauração de Jerusalém",
+    "referencias_compartilhadas": [
+     "Esdras 6:1-2"
+    ],
+    "descricao": "O decreto de Ciro é encontrado em Ecbatana e Dario ordena a retomada da obra do templo."
+   }
+  ]
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas em ordem: a parada e o acontecimento compartilham a referência indicada, no mesmo padrão das ligações existentes do Êxodo (Sucote, Deserto de Sim, Sinai).",
+    "descricao": "Etapa da saída do Egito, na extremidade do deserto.",
+    "ordem": 7,
+    "referencias_compartilhadas": [
+     "Êxodo 13:20"
+    ],
+    "titulo": "Libertação de Israel do Egito"
+   }
+  ],
+  "id_localidade": "eta",
+  "nome": "Etã"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas em ordem: a parada e o acontecimento compartilham a referência indicada, no mesmo padrão das ligações existentes do Êxodo (Sucote, Deserto de Sim, Sinai).",
+    "descricao": "Águas amargas tornadas doces, na jornada pelo deserto.",
+    "ordem": 7,
+    "referencias_compartilhadas": [
+     "Êxodo 15:22-25"
+    ],
+    "titulo": "Libertação de Israel do Egito"
+   }
+  ],
+  "id_localidade": "mara",
+  "nome": "Mara"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas em ordem: a parada e o acontecimento compartilham a referência indicada, no mesmo padrão das ligações existentes do Êxodo (Sucote, Deserto de Sim, Sinai).",
+    "descricao": "Acampamento das doze fontes e setenta palmeiras, na jornada pelo deserto.",
+    "ordem": 7,
+    "referencias_compartilhadas": [
+     "Êxodo 15:27"
+    ],
+    "titulo": "Libertação de Israel do Egito"
+   }
+  ],
+  "id_localidade": "elim",
+  "nome": "Elim"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas em ordem: a parada e o acontecimento compartilham a referência indicada, no mesmo padrão das ligações existentes do Êxodo (Sucote, Deserto de Sim, Sinai).",
+    "descricao": "Água da rocha e vitória sobre Amaleque, na jornada pelo deserto.",
+    "ordem": 7,
+    "referencias_compartilhadas": [
+     "Êxodo 17:1-16"
+    ],
+    "titulo": "Libertação de Israel do Egito"
+   }
+  ],
+  "id_localidade": "refidim",
+  "nome": "Refidim"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas em ordem: a parada e o acontecimento compartilham as referências indicadas, no mesmo padrão das ligações existentes da conquista (Planícies de Moabe, Rio Jordão, Ai).",
+    "descricao": "De Sitim saíram os espias a Jericó e o povo partiu para a travessia do Jordão.",
+    "ordem": 8,
+    "referencias_compartilhadas": [
+     "Josué 2:1",
+     "Josué 3:1"
+    ],
+    "titulo": "Conquista e estabelecimento de Israel em Canaã"
+   }
+  ],
+  "id_localidade": "sitim",
+  "nome": "Sitim"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas em ordem: a parada e o acontecimento compartilham as referências indicadas, no mesmo padrão das ligações existentes da conquista (Planícies de Moabe, Rio Jordão, Ai).",
+    "descricao": "Primeiro acampamento em Canaã: pedras memoriais, circuncisão e Páscoa.",
+    "ordem": 8,
+    "referencias_compartilhadas": [
+     "Josué 4:19-20",
+     "Josué 5:9-12"
+    ],
+    "titulo": "Conquista e estabelecimento de Israel em Canaã"
+   }
+  ],
+  "id_localidade": "gilgal",
+  "nome": "Gilgal"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Primeira viagem missionária: embarque de Paulo e Barnabé para Chipre.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 13:4"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "seleucia",
+  "nome": "Selêucia"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Primeira viagem missionária: passagem por Perge na ida e pregação na volta.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 13:13-14",
+     "Atos 14:25"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "perge",
+  "nome": "Perge"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Primeira viagem missionária: sermão na sinagoga e, na volta, constituição de presbíteros.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 13:14-52",
+     "Atos 14:21-23"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "antioquia-da-pisidia",
+  "nome": "Antioquia da Pisídia"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Primeira viagem missionária: porto do embarque de volta a Antioquia.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 14:25-26"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "atalia",
+  "nome": "Átalia"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Segunda viagem: a visão do macedônio; terceira viagem: a vigília e a restauração de Êutico.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 16:8-11",
+     "Atos 20:6-12"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "troade",
+  "nome": "Trôade"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Segunda viagem missionária: passagem pela Via Egnácia, rumo a Tessalônica.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 17:1"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "anfipolis",
+  "nome": "Anfípolis"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Segunda viagem missionária: passagem pela Via Egnácia, rumo a Tessalônica.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 17:1"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "apolonia",
+  "nome": "Apolônia"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Segunda viagem missionária: os bereanos examinam as Escrituras todos os dias.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 17:10-13"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "bereia",
+  "nome": "Bereia"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Segunda viagem missionária: porto de Corinto, embarque de Paulo para a Síria.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 18:18"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "cencreia",
+  "nome": "Cencreia"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Terceira viagem missionária: Paulo vai por terra a Assos e embarca com a equipe.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 20:13-14"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "assos",
+  "nome": "Assos"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Terceira viagem missionária: escala em Lesbos, no retorno a Jerusalém.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 20:14-15"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "mitilene",
+  "nome": "Mitilene"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Terceira viagem missionária: despedida dos presbíteros de Éfeso, em Mileto.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 20:15-38"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "mileto",
+  "nome": "Mileto"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Terceira viagem missionária: um dia com os irmãos, no retorno a Jerusalém.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 21:7"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "ptolemaida",
+  "nome": "Ptolemaida"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Viagem a Roma: troca de navio em Mira, rumo à Itália.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 27:5-6"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "mira",
+  "nome": "Mira"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Viagem a Roma: o conselho de Paulo desconsiderado antes da tempestade.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 27:8-12"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "belos-portos",
+  "nome": "Belos Portos"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Viagem a Roma: naufrágio, inverno na ilha e curas.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 28:1-10"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "malta",
+  "nome": "Malta"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Viagem a Roma: escala de três dias na Sicília.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 28:12"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "siracusa",
+  "nome": "Siracusa"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Viagem a Roma: escala no estreito de Messina.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 28:13"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "regio",
+  "nome": "Régio"
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação incluída em 10/12/2026, no cruzamento das rotas de Paulo em ordem: a referência da parada está dentro do escopo do evento 25 em Atos, no mesmo padrão das ligações existentes das viagens (Atos 13–14, 16–18, 19–20) e da viagem a Roma (Atos 28, ligação de Roma).",
+    "descricao": "Viagem a Roma: desembarque na Itália e sete dias com os irmãos.",
+    "ordem": 25,
+    "referencias_compartilhadas": [
+     "Atos 28:13-14"
+    ],
+    "titulo": "A expansão missionária da igreja apostólica entre as nações"
+   }
+  ],
+  "id_localidade": "puteoli",
+  "nome": "Putéoli"
+ },
+ {
+  "id_localidade": "tiro",
+  "nome": "Tiro",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 21:3-6"
+    ],
+    "descricao": "Terceira viagem missionária: sete dias com os discípulos, no retorno a Jerusalém.",
+    "confirmacao": "Ligação incluída em 10/12/2026 por decisão do usuário, revertendo a exclusão do cruzamento de 09/12/2026: nas rotas em ordem, Tiro é parada da terceira viagem (Atos 21:3-6), dentro do escopo do evento 25, no mesmo padrão da ligação de Roma (Atos 28)."
+   }
+  ]
+ },
+ {
+  "id_localidade": "sidom",
+  "nome": "Sidom",
+  "eventos": [
+   {
+    "ordem": 25,
+    "titulo": "A expansão missionária da igreja apostólica entre as nações",
+    "referencias_compartilhadas": [
+     "Atos 27:3"
+    ],
+    "descricao": "Viagem a Roma: primeira escala, onde o centurião permitiu que Paulo fosse ver os amigos.",
+    "confirmacao": "Ligação incluída em 10/12/2026 por decisão do usuário, revertendo a exclusão do cruzamento de 09/12/2026: nas rotas em ordem, Sidom é parada da viagem a Roma (Atos 27:3), dentro do escopo do evento 25, no mesmo padrão da ligação de Roma (Atos 28)."
+   }
+  ]
+ },
+ {
+  "eventos": [
+   {
+    "confirmacao": "Ligação curada em 11/12/2026: o evento 16 cobre a queda de Jerusalém e o exílio babilônico; 2 Reis 25 e Jeremias 52 situam em Ribla o julgamento de Zedequias e a execução dos oficiais.",
+    "descricao": "Quartel de Nabucodonosor na Síria: Zedequias é julgado e cegado em Ribla, e os sacerdotes e oficiais de Judá são executados ali, na deportação de 586 a.C.",
+    "ordem": 16,
+    "referencias_compartilhadas": [
+     "2 Reis 25:6",
+     "2 Reis 25:20-21",
+     "Jeremias 52:9-11"
+    ],
+    "titulo": "A queda de Jerusalém, a destruição do templo e o exílio babilônico"
+   }
+  ],
+  "id_localidade": "ribla",
+  "nome": "Ribla"
+ }
+]

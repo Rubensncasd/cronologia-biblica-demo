@@ -1,0 +1,205 @@
+{
+  "livro": 56,
+  "nome": "Tito",
+  "capitulos": [
+    {
+      "capitulo": 1,
+      "versiculos": [
+        {
+          "numero": 1,
+          "texto": "Paulo, servo de Deus, e apostolo de Jesus Christo, segundo a fé dos eleitos de Deus, e o conhecimento da verdade, que é segundo a piedade,"
+        },
+        {
+          "numero": 2,
+          "texto": "Em esperança da vida eterna, a qual Deus, que não pode mentir, prometteu antes dos tempos dos seculos;"
+        },
+        {
+          "numero": 3,
+          "texto": "Mas a seu tempo manifestou a sua palavra pela prégação que me é confiada segundo o mandamento de Deus, nosso Salvador;"
+        },
+        {
+          "numero": 4,
+          "texto": "A Tito, verdadeiro filho, segundo a fé commum, graça, misericordia, e paz da parte de Deus Pae, e da do Senhor Jesus Christo, nosso Salvador."
+        },
+        {
+          "numero": 5,
+          "texto": "Por esta causa te deixei em Creta, para que pozesses em boa ordem as coisas que ainda restam, e de cidade em cidade estabelecesses anciãos, como já te mandei:"
+        },
+        {
+          "numero": 6,
+          "texto": "Aquelle que fôr irreprehensivel, marido de uma mulher, que tenha filhos fieis, que não possam ser accusados de dissolução ou desobedientes."
+        },
+        {
+          "numero": 7,
+          "texto": "Porque convém que o bispo seja irreprehensivel, como dispenseiro da casa de Deus, não soberbo, nem iracundo, nem violento, nem espancador, nem cubiçoso de torpe ganancia;"
+        },
+        {
+          "numero": 8,
+          "texto": "Mas dado á hospitalidade, amante dos bons, moderado, justo, sancto, continente;"
+        },
+        {
+          "numero": 9,
+          "texto": "Retendo firme a fiel palavra, que é conforme a doutrina, para que seja poderoso, assim para admoestar com a sã doutrina, como para convencer aos contradizentes."
+        },
+        {
+          "numero": 10,
+          "texto": "Porque tambem ha muitos desordenados, falladores de vaidades, e enganadores, principalmente os da circumcisão,"
+        },
+        {
+          "numero": 11,
+          "texto": "Aos quaes convem tapar a bocca; os que transtornam casas inteiras ensinando o que não convém, por torpe ganancia."
+        },
+        {
+          "numero": 12,
+          "texto": "Um d'elles, seu proprio propheta, disse: Os cretenses são sempre mentirosos, bestas ruins, ventres preguiçosos."
+        },
+        {
+          "numero": 13,
+          "texto": "Este testemunho é verdadeiro. Portanto reprehende-os severamente, para que sejam sãos na fé:"
+        },
+        {
+          "numero": 14,
+          "texto": "Não dando ouvidos ás fabulas judaicas, e aos mandamentos de homens que se desviam da verdade."
+        },
+        {
+          "numero": 15,
+          "texto": "Todas as coisas são puras para os puros, mas nada é puro para os contaminados e infieis: antes o seu entendimento e consciencia estão contaminados."
+        },
+        {
+          "numero": 16,
+          "texto": "Confessam que conhecem a Deus, porém o negam com as obras, sendo abominaveis, e desobedientes, e reprovados para toda a boa obra. "
+        }
+      ]
+    },
+    {
+      "capitulo": 2,
+      "versiculos": [
+        {
+          "numero": 1,
+          "texto": "Tu, porém, falla o que convém á sã doutrina:"
+        },
+        {
+          "numero": 2,
+          "texto": "Aos velhos, que sejam sobrios, graves, prudentes, sãos na fé, na caridade, e na paciencia;"
+        },
+        {
+          "numero": 3,
+          "texto": "Ás velhas, similhantemente, que sejam sérias no seu viver, como convém a sanctas, não calumniadoras, não dadas a muito vinho, mestras no bem;"
+        },
+        {
+          "numero": 4,
+          "texto": "Para que ensinem as moças a serem prudentes, a amarem seus maridos, a amarem seus filhos,"
+        },
+        {
+          "numero": 5,
+          "texto": "A serem moderadas, castas, boas caseiras, sujeitas a seus maridos; para que a palavra de Deus não seja blasphemada."
+        },
+        {
+          "numero": 6,
+          "texto": "Exhorta similhantemente os mancebos a que sejam moderados."
+        },
+        {
+          "numero": 7,
+          "texto": "Em tudo te dá por exemplo de boas obras; na doutrina mostra incorrupção, gravidade, sinceridade,"
+        },
+        {
+          "numero": 8,
+          "texto": "Palavra sã e irreprehensivel, para que o adversario se envergonhe, não tendo nenhum mal que dizer de nós."
+        },
+        {
+          "numero": 9,
+          "texto": "Exhorta os servos a que se sujeitem a seus senhores, e em tudo agradem, não contradizendo,"
+        },
+        {
+          "numero": 10,
+          "texto": "Não defraudando, antes mostrando toda a boa lealdade, para que em tudo adornem a doutrina de Deus, nosso Salvador."
+        },
+        {
+          "numero": 11,
+          "texto": "Porque a graça de Deus se ha manifestado, trazendo salvação a todos os homens,"
+        },
+        {
+          "numero": 12,
+          "texto": "Ensinando-nos que, renunciando á impiedade e ás concupiscencias mundanas, vivamos n'este presente seculo sobria, e justa, e piamente,"
+        },
+        {
+          "numero": 13,
+          "texto": "Aguardando a bemaventurada esperança e o apparecimento da gloria do grande Deus e nosso Senhor Jesus Christo;"
+        },
+        {
+          "numero": 14,
+          "texto": "O qual se deu a si mesmo por nós para nos remir de toda a iniquidade, e purificar para si mesmo um povo particular, zeloso de boas obras."
+        },
+        {
+          "numero": 15,
+          "texto": "Falla d'isto, e exhorta e reprehende com toda a auctoridade. Ninguem te despreze. "
+        }
+      ]
+    },
+    {
+      "capitulo": 3,
+      "versiculos": [
+        {
+          "numero": 1,
+          "texto": "Admoesta-os a que se sujeitem aos principados e potestades, que lhes obedeçam, e estejam preparados para toda a boa obra;"
+        },
+        {
+          "numero": 2,
+          "texto": "Que a ninguem infamem, nem sejam contenciosos, porém modestos, mostrando toda a mansidão para com todos os homens."
+        },
+        {
+          "numero": 3,
+          "texto": "Porque tambem nós d'antes eramos insensatos, desobedientes, extraviados, servindo a varias concupiscencias e deleites, vivendo em malicia e inveja, odiosos e odiando uns aos outros."
+        },
+        {
+          "numero": 4,
+          "texto": "Mas quando appareceu a benignidade e caridade de Deus, nosso Salvador, para com os homens,"
+        },
+        {
+          "numero": 5,
+          "texto": "Não pelas obras de justiça que houvessemos feito, mas segundo a sua misericordia, nos salvou pela lavagem da regeneração e da renovação do Espirito Sancto;"
+        },
+        {
+          "numero": 6,
+          "texto": "O qual abundantemente derramou sobre nós por Jesus Christo nosso Salvador;"
+        },
+        {
+          "numero": 7,
+          "texto": "Para que, sendo justificados pela sua graça, sejamos feitos herdeiros segundo a esperança da vida eterna."
+        },
+        {
+          "numero": 8,
+          "texto": "Fiel é a palavra, e isto quero que devéras affirmes, para que os que crêem em Deus procurem applicar-se ás boas obras; estas coisas são boas e proveitosas aos homens."
+        },
+        {
+          "numero": 9,
+          "texto": "Mas resiste ás questões loucas, e ás genealogias e contendas, e aos debates ácerca da lei; porque são inuteis e vãos"
+        },
+        {
+          "numero": 10,
+          "texto": "Ao homem hereje, depois de uma e outra admoestação, rejeita-o:"
+        },
+        {
+          "numero": 11,
+          "texto": "Sabendo que o tal está pervertido, e pecca, estando já em si mesmo condemnado."
+        },
+        {
+          "numero": 12,
+          "texto": "Quando te enviar Arthemas, ou Tychico, procura vir ter comigo a Nicopolis; porque deliberei invernar ali."
+        },
+        {
+          "numero": 13,
+          "texto": "Acompanha com muito cuidado Zenas, doutor da lei, e Apollo, para que nada lhes falte."
+        },
+        {
+          "numero": 14,
+          "texto": "E os nossos aprendam tambem a applicar-se ás boas obras, para os usos necessarios, para que não sejam infructuosos."
+        },
+        {
+          "numero": 15,
+          "texto": "Saudam-te todos os que estão comigo. Sauda tu os que nos amam na fé. A graça seja com vós todos. Amen.  "
+        }
+      ]
+    }
+  ]
+}
